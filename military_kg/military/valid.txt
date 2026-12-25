@@ -1,0 +1,3248 @@
+E002158	Category	E011434
+E002886	Country of origin	E005948
+E002886	Type	E011486
+E003030	development time	E001021
+E006388	R&D unit	E011846
+E006910	Country of origin	E010663
+E007317	Country of origin	E012199
+E007389	R&D unit	E010991
+E000310	Type	E012131
+E000539	R&D manufacturers	E011444
+E000539	Type	E011474
+E000588	Country of origin	E009236
+E012360	Country of origin	E010720
+E009935	Country of origin	E009236
+E009935	R&D unit	E009954
+E003798	R&D manufacturers	E003693
+E004732	Type	E011474
+E000002	Type	E012057
+E000004	Country of origin	E010720
+E000004	Type	E002355
+E000001	Type	E011430
+E000682	Country of origin	E010720
+E000685	Type	E012084
+E010167	Category	E012170
+E010166	Country of origin	E003799
+E010169	Category	E012170
+E010176	Category	E012170
+E010182	Country of origin	E003799
+E010170	Country of origin	E003799
+E010185	Category	E011997
+E000693	Type	E011575
+E000696	Current situation	E008968
+E010202	Current situation	E008968
+E010207	Type	E011632
+E010212	Type	E011742
+E000701	Type	E011993
+E010186	Country of origin	E003799
+E010186	Type	E011575
+E010215	Type	E011454
+E010218	manufacturing plant	E007490
+E010219	Country of origin	E003799
+E010213	Category	E004769
+E010227	Category	E012170
+E010238	Country of origin	E003799
+E010238	Category	E012170
+E010225	Category	E004769
+E010225	Type	E011575
+E000707	Category	E012170
+E000708	Country of origin	E003799
+E000824	Category	E011478
+E000882	Country of origin	E003799
+E000895	Number of engines	E012280
+E000942	Type	E011803
+E000950	Country of origin	E010720
+E000964	development time	E001040
+E000981	Type	E012009
+E000985	Country of origin	E011734
+E010255	Number of engines	E012280
+E010255	Type	E009901
+E000995	Type	E011458
+E001001	Type	E011601
+E001016	Type	E012043
+E001019	Category	E004769
+E001052	Country of origin	E003799
+E001048	Country of origin	E003799
+E001050	Type	E012131
+E010256	Country of origin	E003799
+E010256	Category	E011478
+E010256	Type	E011466
+E001063	Type	E011714
+E001264	Country of origin	E009236
+E001269	Category	E011478
+E003904	Country of origin	E011753
+E001290	Country of origin	E003799
+E001290	Category	E011478
+E001297	Country of origin	E009236
+E001301	Country of origin	E003799
+E001304	development time	E001022
+E001304	R&D unit	E003834
+E001310	Category	E012170
+E001313	Category	E012170
+E001315	Predecessor	E004602
+E001319	R&D time	E011674
+E001343	Country of origin	E009236
+E001344	Category	E011478
+E001348	Category	E011478
+E010275	Country of origin	E009236
+E007559	Operational range	E009211
+E007561	Country of origin	E003799
+E007562	Construction time	E001056
+E007562	Current situation	E005689
+E001485	Model	E001488
+E001486	Caliber	E012187
+E007567	Type	E011601
+E007568	Category	E012170
+E007570	Category	E012170
+E007571	manufacturing plant	E006009
+E007571	Category	E012170
+E007572	Current situation	E005690
+E007573	manufacturing plant	E006009
+E007573	Category	E012170
+E007577	Category	E012170
+E001534	engine	E004032
+E001541	Category	E011997
+E001541	development time	E001028
+E001544	Country of origin	E009236
+E001620	Aerodynamic configuration	E012313
+E001622	manufacturer	E005142
+E010291	Category	E011478
+E010291	R&D unit	E011540
+E001626	Category	E004769
+E001630	Country of origin	E003799
+E001630	Operational range	E011822
+E001630	Current situation	E005690
+E001631	Current situation	E005690
+E010293	Current situation	E008521
+E010292	Operational range	E011484
+E010292	Endurance range	E001585
+E001654	Country of origin	E003799
+E001654	Type	E011742
+E001654	Endurance range	E001517
+E010286	Country of origin	E005948
+E001711	Type	E011499
+E001728	manufacturing plant	E005242
+E010302	Country of origin	E003799
+E010303	Type	E011803
+E010308	Country of origin	E003799
+E010315	Country of origin	E003799
+E010314	Country of origin	E011727
+E010312	Category	E004769
+E001772	Production period	E005181
+E010320	Category	E011478
+E007101	Country of origin	E002687
+E001794	Country of origin	E011734
+E001794	Category	E012251
+E010325	Country of origin	E005948
+E010325	R&D time	E011898
+E010326	Category	E011478
+E010333	manufacturing plant	E005242
+E010332	Country of origin	E003799
+E010340	Operational range	E012063
+E010336	Type	E012009
+E010350	Category	E011478
+E010351	Type	E011601
+E010346	Category	E011478
+E010348	R&D manufacturers	E003835
+E010359	Country of origin	E009236
+E010359	Subtype	E009564
+E010360	Type	E012243
+E010361	Category	E012170
+E010356	Category	E004769
+E010367	Category	E012170
+E010365	Country of origin	E009236
+E010363	Type	E012111
+E010378	Chassis type	E010996
+E010380	Type	E011996
+E010381	Country of origin	E005861
+E010382	Category	E012170
+E010385	Combat history	E012293
+E010386	Charge type	E009620
+E010391	Category	E012170
+E010391	Weapons and equipment	E012266
+E010395	Type	E011601
+E010393	Type	E011994
+E001781	Category	E011478
+E001869	manufacturer	E003712
+E001870	Type	E012193
+E001872	manufacturer	E011867
+E010400	Endurance range	E007556
+E010402	Country of origin	E003799
+E010401	Category	E011478
+E010408	Category	E012170
+E010410	Category	E012170
+E010404	Country of origin	E003799
+E010406	Type	E011994
+E005204	Category	E004549
+E010416	Type	E011992
+E010414	Category	E011478
+E010417	Category	E012251
+E010420	Country of origin	E005948
+E010420	R&D unit	E007551
+E001911	Category	E011478
+E001906	Category	E011478
+E010428	Country of origin	E003799
+E010428	Type	E011765
+E010424	Country of origin	E003799
+E010425	Chassis type	E011605
+E010425	Type	E011474
+E010436	Country of origin	E003799
+E010436	Type	E012009
+E010437	Country of origin	E003799
+E010441	Category	E004769
+E010439	Country of origin	E005948
+E001973	Current situation	E005690
+E010457	Category	E004549
+E010453	Country of origin	E003799
+E010453	Type	E011765
+E010451	R&D manufacturers	E007270
+E001985	Category	E012170
+E001986	Category	E012170
+E010461	Category	E011478
+E010463	Category	E011478
+E010477	Country of origin	E003799
+E001990	Current situation	E005690
+E010481	Category	E011478
+E001992	Type	E012243
+E010487	Type	E011458
+E010491	Type	E012163
+E001991	Category	E004769
+E010494	Category	E004769
+E001993	Country of origin	E003799
+E001994	Type	E012243
+E001995	Country of origin	E003799
+E001995	Current situation	E005689
+E010500	Type	E012056
+E001998	Type	E012243
+E010496	Type	E011458
+E010497	Type	E011943
+E002004	Category	E012170
+E002002	Production period	E001041
+E010503	Country of origin	E005948
+E010504	Number of engines	E012182
+E010504	Category	E011434
+E010504	R&D unit	E007269
+E002012	Category	E012251
+E002012	Type	E011943
+E010514	Country of origin	E005948
+E010514	Type	E011943
+E010509	Country of origin	E003799
+E010525	Country of origin	E003799
+E010525	Type	E011993
+E010521	Category	E011997
+E010531	Category	E004769
+E010531	Type	E012084
+E010529	flight speed	E012236
+E010526	Country of origin	E003799
+E010526	birth time	E012285
+E003965	Category	E012170
+E010543	Country of origin	E009236
+E010540	Chassis type	E011605
+E010546	Country of origin	E005948
+E010550	Type	E011445
+E002037	Type	E011943
+E010553	Model	E011764
+E010553	Type	E011803
+E010557	Type	E012163
+E010562	Type	E012009
+E010563	Model	E011764
+E010563	Category	E011478
+E010564	R&D manufacturers	E007281
+E010571	Category	E012251
+E010570	Chassis type	E011605
+E010585	Category	E004769
+E010589	Type	E011943
+E000013	Country of origin	E009236
+E000013	Category	E011997
+E002045	Category	E011997
+E002047	Country of origin	E009236
+E002049	Fuze (Chinese name: yǐnxìn)	E012273
+E002049	Type	E011432
+E002050	Type	E011499
+E002051	Type	E012084
+E002124	Aerodynamic configuration	E012229
+E002124	Type	E011486
+E002127	Number of engines	E012182
+E002128	Category	E011478
+E002123	Category	E011434
+E002129	production unit	E004344
+E002131	Number of engines	E012280
+E002131	Category	E011434
+E002132	Number of engines	E012182
+E002133	Number of engines	E012182
+E002135	Country of origin	E010663
+E002137	Number of engines	E012280
+E002138	Country of origin	E010663
+E002139	Country of origin	E009236
+E002141	Type	E002355
+E002140	Country of origin	E010663
+E002142	Category	E011434
+E002144	Country of origin	E005861
+E002144	R&D unit	E002431
+E002145	Number of engines	E012182
+E002145	R&D unit	E011537
+E002147	R&D unit	E007462
+E002147	flight speed	E012236
+E002148	Country of origin	E005861
+E002149	Guidance system	E011020
+E002150	production unit	E012014
+E002152	Country of origin	E010720
+E002152	Number of engines	E012280
+E002155	Aerodynamic configuration	E012229
+E002155	Type	E009901
+E002156	Country of origin	E003799
+E002156	Category	E012170
+E002157	flight speed	E012236
+E002160	Type	E011714
+E002162	flight speed	E012236
+E002169	Chassis type	E010996
+E002176	Country of origin	E010720
+E002179	Aerodynamic configuration	E012181
+E002181	launch location	E004787
+E002181	Category	E012210
+E002184	Country of origin	E010663
+E002188	Category	E011478
+E002190	Category	E004769
+E002192	R&D unit	E005231
+E002196	Country of origin	E010663
+E002199	Category	E011997
+E002206	Number of engines	E012182
+E002206	Category	E011434
+E002206	Aerodynamic configuration	E012181
+E002206	R&D unit	E011537
+E002209	development time	E001056
+E002210	Fuze (Chinese name: yǐnxìn)	E012109
+E002214	Category	E011997
+E002216	Country of origin	E010663
+E002217	Category	E011997
+E002217	Type	E011430
+E002219	Category	E011434
+E002220	development time	E011981
+E002223	manufacturer	E011852
+E002227	Country of origin	E009480
+E002228	Country of origin	E003799
+E002239	flight speed	E012236
+E002243	Category	E012251
+E002249	Country of origin	E010663
+E002249	Launch performance	E011496
+E002252	Type	E011829
+E002254	Type	E011475
+E002257	Chassis type	E011605
+E002257	Type	E011943
+E002259	Country of origin	E011734
+E002251	Category	E011434
+E002251	Aerodynamic configuration	E012248
+E002251	flight speed	E009460
+E002270	Country of origin	E003799
+E002272	Aerodynamic configuration	E012248
+E002276	Country of origin	E011734
+E002279	Country of origin	E011734
+E002279	R&D unit	E004515
+E002281	flight speed	E012236
+E002283	Country of origin	E011734
+E002291	Number of engines	E012182
+E002295	Type	E012163
+E002302	Aerodynamic configuration	E012181
+E002304	Number of engines	E012182
+E002304	flight speed	E012236
+E002306	Type	E011430
+E002310	R&D manufacturers	E007068
+E002310	Type	E011829
+E002285	Launch performance	E011496
+E002314	Number of engines	E012280
+E002315	Category	E011434
+E002316	Country of origin	E009236
+E002317	Aerodynamic configuration	E012229
+E002319	Number of engines	E012280
+E002319	Type	E012270
+E002320	Chassis type	E010996
+E002323	Number of engines	E012280
+E002323	Category	E011434
+E002324	Retirement time	E005690
+E002327	Country of origin	E011734
+E002327	Number of engines	E012280
+E002313	Country of origin	E011753
+E002329	Country of origin	E010663
+E002330	Country of origin	E011734
+E002331	flight speed	E012236
+E002334	Category	E004549
+E002335	Category	E004549
+E002335	development time	E001041
+E002337	R&D unit	E004156
+E002337	Type	E011646
+E002349	Category	E004769
+E002351	Country of origin	E011836
+E002393	Country of origin	E004052
+E002404	Type	E011646
+E002597	Country of origin	E010663
+E002597	Type	E002656
+E002629	launch vehicle	E002710
+E002673	Type	E012112
+E002675	Number of engines	E012182
+E002857	Country of origin	E010663
+E002856	Category	E011434
+E002862	flight speed	E012236
+E002864	Category	E011434
+E002864	Type	E011542
+E002865	R&D unit	E007071
+E002860	production unit	E007647
+E002867	Aerodynamic configuration	E012229
+E002868	Country of origin	E010663
+E002869	Aerodynamic configuration	E012229
+E002873	Type	E011542
+E002874	Number of engines	E011733
+E002875	Type	E011541
+E002876	Category	E011434
+E002879	Category	E011434
+E002880	Country of origin	E005861
+E002881	Category	E004549
+E002882	R&D unit	E006605
+E002882	Type	E011541
+E002883	Category	E004549
+E002889	Aerodynamic configuration	E012229
+E002889	flight speed	E012236
+E002890	Number of engines	E012182
+E002893	Type	E012057
+E002897	Category	E012251
+E002896	Chassis type	E010996
+E002898	Chassis type	E010996
+E002898	Type	E012057
+E002900	Country of origin	E009236
+E002902	Category	E012251
+E002904	Category	E012251
+E002907	Chassis type	E011605
+E002908	Number of engines	E012280
+E002908	Type	E009901
+E002925	Aerodynamic configuration	E012229
+E002929	Category	E011434
+E002930	Type	E011543
+E002933	Aerodynamic configuration	E012248
+E002933	R&D unit	E003394
+E002933	Type	E011543
+E002934	flight speed	E012236
+E002937	Country of origin	E010663
+E002939	Type	E011509
+E002940	Current situation	E008509
+E002940	Endurance range	E001531
+E002945	Type	E011509
+E002946	Current situation	E008521
+E002949	Country of origin	E010663
+E002950	Category	E012170
+E002951	Type	E011509
+E002953	manufacturing plant	E011604
+E002953	Category	E012170
+E002954	Type	E011509
+E002956	Category	E012170
+E002959	Country of origin	E010663
+E002962	Endurance range	E001845
+E002964	Type	E011509
+E002966	Country of origin	E010663
+E002966	manufacturing plant	E012031
+E002967	Country of origin	E010663
+E002969	Category	E012170
+E002970	manufacturing plant	E011565
+E002971	Category	E012170
+E002971	Operational range	E012063
+E002971	Type	E011509
+E002972	Endurance range	E001951
+E002973	Category	E012170
+E002974	Endurance range	E001951
+E002975	Type	E011509
+E002976	Type	E011509
+E002981	Country of origin	E010663
+E002982	Subtype	E011816
+E002985	Type	E011509
+E002986	manufacturing plant	E012081
+E002990	Category	E012170
+E002993	Type	E011509
+E002994	Country of origin	E010663
+E002996	manufacturing plant	E012038
+E002997	Country of origin	E010663
+E002997	Endurance range	E000936
+E003000	Country of origin	E010663
+E003000	Operational range	E002554
+E003001	manufacturing plant	E012037
+E003002	Type	E011509
+E003010	Category	E004769
+E003009	Category	E004769
+E003008	Type	E002355
+E003006	Country of origin	E010720
+E003011	Aerodynamic configuration	E012248
+E003013	Type	E011474
+E003018	Number of engines	E012182
+E003018	Type	E011542
+E003018	flight speed	E012236
+E003029	Country of origin	E010663
+E003031	Country of origin	E010663
+E003031	Category	E004549
+E003037	Category	E004549
+E003037	R&D unit	E005513
+E003038	Category	E011478
+E003039	Type	E012131
+E003040	Category	E012251
+E003041	Category	E011478
+E003044	Country of origin	E009236
+E003045	Category	E012251
+E003048	Category	E012251
+E003058	Category	E011434
+E003059	R&D unit	E004513
+E003060	Type	E011541
+E003062	flight speed	E012236
+E003063	Number of engines	E012280
+E003063	Aerodynamic configuration	E012229
+E003067	Category	E012251
+E003069	birth time	E011903
+E003072	Category	E004549
+E003073	Category	E004549
+E003076	Aerodynamic configuration	E012229
+E003075	Chassis type	E011605
+E003081	Country of origin	E009236
+E003083	Type	E011542
+E003084	Country of origin	E009236
+E003085	Type	E011474
+E003087	Type	E011474
+E003089	Country of origin	E009236
+E003089	Category	E012251
+E003074	Chassis type	E011605
+E003074	Type	E011943
+E003091	Type	E009901
+E003224	Type	E012158
+E003252	Type	E011714
+E003253	Category	E011434
+E003253	Type	E011714
+E003254	Number of engines	E012280
+E003265	Category	E004769
+E003348	Category	E012210
+E003462	Country of origin	E009480
+E002471	Country of origin	E011753
+E002471	Type	E011435
+E003464	Type	E012270
+E003466	Number of engines	E012280
+E003468	Country of origin	E010663
+E003468	flight speed	E012236
+E003470	flight speed	E012236
+E003471	Category	E011434
+E003471	Aerodynamic configuration	E012229
+E003473	Number of engines	E011733
+E003474	Category	E004549
+E003474	Type	E008558
+E003476	Aerodynamic configuration	E012248
+E003477	Category	E011434
+E003479	Type	E009901
+E003481	Country of origin	E009236
+E003482	Country of origin	E009236
+E003478	Type	E009901
+E003490	Country of origin	E009236
+E003490	development time	E002414
+E003489	Number of engines	E011733
+E003489	Aerodynamic configuration	E012248
+E003489	flight speed	E012236
+E003492	Number of engines	E011733
+E003492	production unit	E006519
+E003498	Country of origin	E012216
+E003498	Category	E004769
+E003499	Country of origin	E003799
+E003497	Category	E011434
+E003497	flight speed	E012236
+E003503	Country of origin	E010663
+E003504	Aerodynamic configuration	E012229
+E003504	flight speed	E012236
+E003505	Number of engines	E012280
+E003505	Aerodynamic configuration	E012229
+E003508	Category	E004549
+E003508	R&D unit	E002511
+E003513	Category	E011434
+E003513	Aerodynamic configuration	E012181
+E003514	Type	E002656
+E003515	Country of origin	E010720
+E003517	Country of origin	E005861
+E003517	Number of engines	E012280
+E003518	launch location	E005699
+E003519	flight speed	E012236
+E003522	Category	E012210
+E003526	Country of origin	E010663
+E003527	Country of origin	E010663
+E003528	development time	E001040
+E003543	Number of engines	E012280
+E003543	Category	E011434
+E003542	Category	E011434
+E003544	Country of origin	E010720
+E003546	Category	E011434
+E003548	Category	E011997
+E003548	Type	E011432
+E003553	Category	E011434
+E003557	Category	E012210
+E003561	Category	E004769
+E003561	Type	E002355
+E003558	Launch performance	E011496
+E003558	Category	E004769
+E003563	Number of engines	E012182
+E003562	Number of engines	E012182
+E003562	flight speed	E012236
+E003566	Category	E011434
+E003573	Country of origin	E010663
+E003573	Type	E011435
+E003575	Type	E011435
+E003579	Category	E012170
+E003581	Category	E012170
+E003582	Endurance range	E001238
+E003583	Endurance range	E001238
+E003584	Endurance range	E000866
+E003591	Category	E012170
+E003591	Type	E011435
+E003592	Category	E012170
+E003592	Endurance range	E001238
+E003593	Type	E011435
+E003593	Endurance range	E000805
+E003594	Type	E011435
+E003597	Category	E012170
+E003602	Country of origin	E010663
+E003602	Type	E011435
+E003603	manufacturing plant	E011565
+E003604	Current situation	E008521
+E003605	Type	E011435
+E003608	Country of origin	E010663
+E003614	Type	E011435
+E003615	Type	E011435
+E003616	Country of origin	E010663
+E003620	Country of origin	E010663
+E003620	Current situation	E008521
+E003620	Endurance range	E001955
+E003623	Current situation	E005690
+E003626	Type	E011435
+E003627	Type	E011435
+E003630	Category	E012170
+E003632	Type	E011435
+E003634	Category	E004769
+E003640	Launch performance	E008946
+E003640	Category	E004769
+E003641	manufacturer	E003716
+E003643	Country of origin	E005861
+E003644	R&D unit	E003687
+E003911	Type	E012158
+E003949	Category	E011434
+E003994	Country of origin	E010663
+E004007	Country of origin	E010720
+E004062	Type	E012057
+E004064	Type	E011803
+E004065	Country of origin	E010663
+E004066	Type	E011803
+E004068	Category	E011478
+E004072	Category	E012251
+E004070	Type	E012057
+E004074	Number of engines	E012182
+E004074	Category	E011434
+E004075	R&D manufacturers	E008510
+E004076	Number of engines	E012182
+E004076	Aerodynamic configuration	E012229
+E004076	Type	E011542
+E004085	Type	E005128
+E004086	Country of origin	E010663
+E004093	Country of origin	E003799
+E004093	Category	E011997
+E004094	Country of origin	E010720
+E004094	flight speed	E012236
+E004095	Number of engines	E012280
+E004095	Category	E011434
+E004096	launch location	E006191
+E004096	Category	E012210
+E004098	Type	E011765
+E004107	Type	E011939
+E004143	Category	E011434
+E004289	Number of engines	E012280
+E004290	Type	E011542
+E004291	Country of origin	E011753
+E004291	flight speed	E012236
+E004292	Type	E011542
+E004347	Type	E011714
+E004372	Category	E011478
+E004375	Chassis type	E011605
+E004378	Category	E011434
+E004381	flight speed	E012236
+E004385	Type	E011681
+E004389	flight speed	E012236
+E004392	production unit	E005231
+E004403	Number of engines	E012182
+E004403	Aerodynamic configuration	E012181
+E004406	Type	E012271
+E004406	Retirement time	E005690
+E004406	flight speed	E012236
+E004408	Category	E011434
+E004408	Type	E004474
+E004409	flight speed	E009460
+E004410	Chassis type	E011605
+E004411	Type	E012271
+E004412	Category	E011434
+E004416	Number of engines	E012280
+E004417	R&D unit	E011691
+E004418	Country of origin	E003350
+E004420	Aerodynamic configuration	E012229
+E004423	Type	E002355
+E004425	Country of origin	E010663
+E004425	Aerodynamic configuration	E012229
+E004425	R&D unit	E006519
+E004426	Country of origin	E010663
+E004428	Country of origin	E003350
+E004428	Type	E011543
+E004429	Type	E011543
+E004429	flight speed	E012236
+E004431	Type	E002656
+E004481	Type	E009901
+E004535	Type	E002656
+E004553	Country of origin	E011753
+E004557	Category	E011434
+E004557	Type	E011714
+E004558	Country of origin	E010663
+E004558	R&D unit	E003991
+E004559	Number of engines	E012280
+E004566	flight speed	E009460
+E004564	flight speed	E009460
+E004569	R&D unit	E005099
+E004573	Country of origin	E010663
+E004573	Number of engines	E012280
+E004573	flight speed	E012236
+E004574	Number of engines	E012280
+E004575	Country of origin	E010663
+E004575	flight speed	E009460
+E004579	Country of origin	E010663
+E004579	flight speed	E009460
+E004582	Aerodynamic configuration	E012248
+E004583	Aerodynamic configuration	E012248
+E004584	Number of engines	E012182
+E004584	Category	E011434
+E004584	Type	E012112
+E004585	Country of origin	E010663
+E004586	flight speed	E012236
+E004589	Country of origin	E010663
+E004589	Type	E011714
+E004591	Category	E011434
+E004595	flight speed	E012236
+E000179	Country of origin	E010663
+E004603	Type	E011543
+E004605	Number of engines	E012280
+E004607	R&D unit	E011938
+E004609	Category	E011434
+E004609	production unit	E004341
+E004614	flight speed	E012236
+E004615	Aerodynamic configuration	E012229
+E004617	R&D unit	E005233
+E004617	Type	E011542
+E004620	Aerodynamic configuration	E012229
+E004620	Type	E011714
+E004626	Chassis type	E010996
+E004626	Type	E012057
+E004625	Country of origin	E009236
+E004628	Type	E011499
+E004629	Type	E012211
+E004631	Category	E004769
+E004631	Type	E002355
+E004633	Type	E011714
+E004633	flight speed	E009460
+E004635	Chassis type	E011605
+E004639	Type	E011992
+E004640	Category	E004769
+E004647	Country of origin	E010663
+E004648	Country of origin	E010663
+E004653	Category	E004769
+E004660	manufacturer	E004691
+E004663	Type	E011499
+E004664	manufacturer	E004691
+E004672	Launch performance	E011496
+E004675	Number of engines	E012280
+E004675	flight speed	E012236
+E004676	Country of origin	E005861
+E004677	development time	E001056
+E004680	Type	E011475
+E004997	Number of engines	E012280
+E004997	Type	E012112
+E004999	Category	E011434
+E005003	engine	E004751
+E005003	Type	E011714
+E005004	Aerodynamic configuration	E012229
+E005005	Category	E011434
+E005005	Type	E011714
+E005007	Number of engines	E012185
+E005008	Aerodynamic configuration	E012229
+E005009	Number of engines	E012280
+E005010	Category	E011434
+E005013	Aerodynamic configuration	E012229
+E005015	Country of origin	E005948
+E005016	Category	E011434
+E005017	Type	E005128
+E005019	Category	E011478
+E005019	R&D unit	E005114
+E005020	R&D unit	E005114
+E005021	Category	E011478
+E005023	Category	E012251
+E005023	Chassis type	E010996
+E005031	Category	E004549
+E005038	R&D time	E001028
+E005046	Country of origin	E003350
+E005045	Country of origin	E003350
+E005053	Category	E004769
+E005055	Category	E011478
+E005069	Category	E012251
+E005077	Category	E011434
+E005077	Aerodynamic configuration	E012313
+E005169	Country of origin	E002822
+E005194	Type	E012009
+E005267	Country of origin	E010663
+E005275	Aerodynamic configuration	E012181
+E005275	flight speed	E012236
+E005276	engine	E001180
+E005287	Country of origin	E011734
+E005291	Country of origin	E002822
+E005293	Country of origin	E002822
+E005298	Type	E012270
+E005300	manufacturer	E005142
+E005304	Country of origin	E003189
+E005307	R&D unit	E007690
+E005308	Country of origin	E009236
+E005310	Launch performance	E008946
+E005312	Type	E012213
+E005412	Country of origin	E011753
+E005413	Aerodynamic configuration	E012229
+E005415	Type	E011542
+E005417	Country of origin	E011753
+E005417	Category	E011434
+E005417	Aerodynamic configuration	E012229
+E005420	flight speed	E012236
+E005421	Country of origin	E011753
+E005421	Category	E011434
+E005462	engine	E006660
+E005502	manufacturer	E011439
+E005508	Type	E011714
+E005508	flight speed	E012236
+E005568	Number of engines	E012280
+E005568	Type	E011486
+E005569	Aerodynamic configuration	E012248
+E005569	Type	E011542
+E005619	Country of origin	E009236
+E005620	Country of origin	E010663
+E005620	R&D unit	E005095
+E005622	Number of engines	E012280
+E005622	Aerodynamic configuration	E012248
+E005622	flight speed	E012236
+E005625	Number of engines	E012280
+E010605	Category	E012170
+E005650	Type	E011499
+E005653	flight speed	E012236
+E005657	Country of origin	E005697
+E005660	Chassis type	E011605
+E005663	Country of origin	E009236
+E005664	birth time	E001003
+E005816	Type	E002355
+E005826	Construction time	E012285
+E005887	Aerodynamic configuration	E011649
+E005895	Country of origin	E003799
+E005904	Category	E011434
+E005904	Aerodynamic configuration	E012313
+E005906	Category	E011434
+E005907	Type	E011714
+E005908	flight speed	E012236
+E005909	Aerodynamic configuration	E012229
+E005909	R&D unit	E007462
+E005910	R&D unit	E010991
+E005911	Country of origin	E005948
+E005912	Number of engines	E012182
+E005912	Service time	E006450
+E005912	Aerodynamic configuration	E012248
+E005913	Number of engines	E012280
+E005915	Category	E012210
+E005918	Country of origin	E003799
+E005925	Type	E011466
+E005926	R&D unit	E005231
+E005927	Type	E009901
+E006006	Country of origin	E010720
+E006006	Category	E011434
+E006037	Aerodynamic configuration	E012248
+E006037	Type	E011542
+E006037	flight speed	E012236
+E006038	Number of engines	E011733
+E006039	Number of engines	E012182
+E006039	R&D unit	E006069
+E006040	Aerodynamic configuration	E012248
+E006041	Category	E011434
+E006041	Aerodynamic configuration	E012248
+E006080	Country of origin	E009236
+E006081	Guidance system	E012102
+E006081	Type	E011430
+E006084	Category	E011997
+E006088	Type	E011499
+E006098	R&D unit	E011963
+E006098	Type	E007761
+E006098	flight speed	E012236
+E006100	Category	E011434
+E006101	Country of origin	E010663
+E006103	Country of origin	E009215
+E006104	Category	E011434
+E006104	flight speed	E009460
+E006105	Country of origin	E011811
+E006105	Category	E004769
+E006109	Type	E012246
+E006115	Category	E004769
+E006115	Type	E012176
+E006119	Number of engines	E012182
+E006121	Country of origin	E009236
+E006122	Chassis type	E011605
+E006123	Type	E011943
+E006124	Type	E002355
+E006213	Type	E011431
+E006216	Type	E011714
+E006217	Number of engines	E012280
+E006217	flight speed	E012236
+E006218	Country of origin	E005948
+E006218	Number of engines	E012280
+E006218	Type	E011714
+E006219	Number of engines	E012280
+E006219	Category	E011434
+E006219	flight speed	E012236
+E006220	Category	E011434
+E006220	Aerodynamic configuration	E012229
+E006222	flight speed	E012236
+E006225	Number of engines	E012182
+E006227	Aerodynamic configuration	E012229
+E006228	Category	E011434
+E006230	Number of engines	E012280
+E006230	flight speed	E012236
+E006231	Type	E011714
+E006232	Country of origin	E005948
+E006232	Category	E011434
+E006233	Type	E011714
+E006233	flight speed	E012236
+E006234	Type	E011714
+E006235	flight speed	E012236
+E006236	Aerodynamic configuration	E012229
+E006237	Country of origin	E005948
+E006238	Category	E011434
+E006240	Category	E011434
+E006240	Aerodynamic configuration	E012229
+E006240	Type	E011542
+E006244	Aerodynamic configuration	E012229
+E006245	Category	E011434
+E006246	Category	E011434
+E006246	flight speed	E012236
+E006249	Country of origin	E005948
+E006249	Aerodynamic configuration	E012229
+E006249	Type	E011714
+E006250	Type	E011714
+E006251	Category	E004769
+E006270	Category	E004769
+E006355	Type	E012112
+E006358	Category	E011434
+E006358	Aerodynamic configuration	E012229
+E006358	R&D unit	E003746
+E006359	R&D unit	E003152
+E006363	Powerplant	E011687
+E006367	production unit	E006519
+E006369	Type	E012193
+E006368	Model	E002726
+E006380	Country of origin	E010720
+E006382	Country of origin	E010720
+E006384	Category	E011478
+E006387	Category	E004769
+E006392	R&D manufacturers	E007068
+E006392	Type	E011829
+E006394	Chassis type	E010996
+E006396	Category	E012251
+E006397	Number of engines	E012182
+E006401	development time	E012285
+E006401	Type	E012246
+E006399	Country of origin	E009215
+E006409	Type	E011829
+E006412	Type	E011943
+E006415	Country of origin	E003799
+E006416	Type	E011714
+E006419	Aerodynamic configuration	E012229
+E006419	production unit	E011921
+E006428	Country of origin	E010663
+E006428	flight speed	E012236
+E006429	Category	E011434
+E006464	Number of engines	E012280
+E006465	Aerodynamic configuration	E012229
+E006466	Country of origin	E010663
+E006466	Aerodynamic configuration	E012248
+E006468	Category	E012170
+E006492	Category	E012170
+E006495	Country of origin	E012216
+E006668	Category	E011434
+E006669	Category	E011478
+E006671	Category	E012251
+E006674	Country of origin	E005831
+E006675	Category	E011997
+E006676	Chassis type	E011605
+E006676	Type	E011829
+E006680	Country of origin	E011753
+E006680	Category	E004549
+E006680	R&D unit	E004195
+E006680	Charge type	E009662
+E006682	manufacturer	E007553
+E006682	launch location	E005971
+E006690	Type	E012163
+E006691	Country of origin	E010663
+E006691	Category	E011478
+E006693	Type	E012163
+E006696	Category	E011478
+E006696	Type	E012163
+E006699	Country of origin	E010663
+E006704	Chassis type	E010996
+E006706	Category	E012251
+E006708	Country of origin	E010663
+E006711	Type	E011458
+E006714	Type	E012024
+E006715	Country of origin	E010663
+E006715	development time	E001013
+E006718	Category	E011997
+E006727	Launch performance	E011496
+E006727	Type	E011499
+E006736	Country of origin	E010663
+E006740	Model	E011597
+E006725	Country of origin	E010663
+E006724	Type	E012009
+E006688	Type	E011458
+E006745	Production period	E011426
+E006749	Type	E012193
+E006757	Country of origin	E010663
+E006759	Chassis type	E011605
+E006760	Country of origin	E010663
+E006760	Category	E004769
+E006756	Category	E004549
+E006763	Type	E012193
+E006762	Category	E004549
+E006769	Chassis type	E011605
+E006743	Category	E012251
+E006743	Type	E011943
+E006780	Country of origin	E010663
+E006773	Category	E012251
+E006773	Chassis type	E011605
+E006775	Category	E004769
+E006772	Country of origin	E010663
+E006772	birth time	E001003
+E006794	Type	E012163
+E006795	Category	E011478
+E006798	Country of origin	E010663
+E006798	Type	E011943
+E006800	Category	E012251
+E006808	Country of origin	E010663
+E006807	Type	E011458
+E006809	Country of origin	E005861
+E006810	development time	E011665
+E006812	Type	E011474
+E006816	Category	E012251
+E006813	Country of origin	E010663
+E006822	Country of origin	E010663
+E006824	Country of origin	E010663
+E006824	Type	E011765
+E006823	Country of origin	E010663
+E006825	Category	E004769
+E006829	manufacturer	E011376
+E006829	Category	E004769
+E006833	Country of origin	E010663
+E006836	Country of origin	E010663
+E006827	Type	E012246
+E006837	Category	E012251
+E006837	Chassis type	E010996
+E006840	Category	E004769
+E006843	Chassis type	E011605
+E006845	Production period	E011917
+E006848	Country of origin	E003350
+E006848	Category	E011997
+E006856	Country of origin	E011734
+E006856	Launch performance	E012166
+E006857	Fuze (Chinese name: yǐnxìn zhuāngzhì)	E012273
+E006857	development time	E001040
+E006859	Category	E004769
+E006861	Country of origin	E010663
+E006861	R&D unit	E007071
+E006862	Country of origin	E010663
+E006862	flight speed	E012236
+E006863	Country of origin	E003350
+E006864	Number of engines	E012182
+E006864	Category	E011434
+E006866	Category	E004549
+E006870	Country of origin	E005861
+E006870	R&D unit	E006964
+E006870	flight speed	E012236
+E006871	Type	E011714
+E006872	Country of origin	E005861
+E006872	Number of engines	E012182
+E006873	Type	E011992
+E006876	Country of origin	E010663
+E006880	Category	E011434
+E006880	R&D unit	E007111
+E006881	Country of origin	E003350
+E006883	Aerodynamic configuration	E012248
+E006884	Operational range	E004522
+E006885	Category	E012170
+E006885	Type	E011601
+E006890	Country of origin	E008065
+E006897	Country of origin	E010663
+E006901	Type	E011500
+E006903	Tail device	E007596
+E006905	R&D time	E011426
+E006904	Country of origin	E010663
+E006907	Country of origin	E010663
+E006911	Type	E012024
+E006919	Category	E004549
+E006922	Fuze (Chinese name: yǐnxìn zhuāngzhì)	E009304
+E006926	Country of origin	E008592
+E006927	Type	E011829
+E006935	Category	E004549
+E006937	Category	E004769
+E006939	Country of origin	E011753
+E006941	Aerodynamic configuration	E012229
+E006942	Country of origin	E005861
+E006942	Type	E011992
+E006944	Country of origin	E010663
+E006949	Category	E012210
+E006952	Type	E012084
+E006953	Country of origin	E004245
+E006956	Aerodynamic configuration	E012229
+E006994	Country of origin	E011734
+E007133	Category	E011434
+E007134	flight speed	E012236
+E007135	Aerodynamic configuration	E012229
+E007138	Type	E009901
+E007140	Aerodynamic configuration	E012229
+E007141	Category	E011434
+E007141	Aerodynamic configuration	E012248
+E007156	Country of origin	E011753
+E007156	Construction time	E012285
+E007176	Category	E012210
+E007176	launch vehicle	E002710
+E007177	R&D unit	E009479
+E007192	Number of engines	E012280
+E007218	Category	E011997
+E007304	Country of origin	E010663
+E007304	Type	E012267
+E007306	Country of origin	E010663
+E007308	Subtype	E000311
+E007311	Country of origin	E010663
+E007313	Type	E012193
+E007318	Charge type	E012265
+E007320	Country of origin	E010663
+E007320	Category	E004549
+E007320	Fuze (Chinese name: yǐnxìn zhuāngzhì)	E012273
+E007320	Charge type	E009625
+E007319	Type	E011943
+E007321	Category	E011478
+E007322	Fuze (Chinese name: yǐnxìn zhuāngzhì)	E012273
+E007322	R&D unit	E010728
+E007323	R&D unit	E005512
+E007323	Type	E012267
+E007324	Category	E004549
+E007324	Type	E012267
+E007327	Country of origin	E010663
+E007334	Category	E012170
+E007309	Type	E011485
+E007344	Type	E005128
+E007391	Country of origin	E010663
+E007391	Number of engines	E012182
+E007391	Aerodynamic configuration	E012229
+E007391	Type	E012270
+E007393	Number of engines	E012280
+E007412	Country of origin	E010663
+E007413	flight speed	E012236
+E007418	Category	E011434
+E007424	Country of origin	E010720
+E007429	Country of origin	E007506
+E007429	Charge type	E002854
+E007430	Charge type	E002854
+E007431	Charge type	E002854
+E007438	Country of origin	E007506
+E007604	Country of origin	E012051
+E007694	Country of origin	E010663
+E007694	Type	E012112
+E007695	Number of engines	E012182
+E007695	Type	E012112
+E007696	Country of origin	E010663
+E007696	Number of engines	E012182
+E007696	Category	E011434
+E007696	Type	E012112
+E007698	flight speed	E012236
+E007701	Country of origin	E010663
+E007701	Number of engines	E012182
+E007702	flight speed	E012236
+E007703	Type	E011465
+E007703	flight speed	E012236
+E007705	Model	E011764
+E007706	Category	E011478
+E007707	Category	E012251
+E007707	Chassis type	E011605
+E007715	Category	E012251
+E007717	R&D unit	E002596
+E007722	Type	E011499
+E007724	Country of origin	E010663
+E007830	Type	E002656
+E007830	launch vehicle	E008055
+E007835	Category	E012170
+E007835	Operational range	E004522
+E007853	Country of origin	E010614
+E007853	Type	E011474
+E007864	Type	E007850
+E007870	Category	E011434
+E007872	Aerodynamic configuration	E012229
+E007872	Type	E011714
+E007873	Number of engines	E012182
+E007873	Aerodynamic configuration	E012229
+E007871	Number of engines	E011733
+E007877	Category	E011434
+E007877	Aerodynamic configuration	E012229
+E007877	flight speed	E012236
+E007876	Category	E011434
+E007879	Aerodynamic configuration	E012229
+E007879	R&D unit	E012119
+E007881	Type	E011714
+E007882	Country of origin	E010663
+E007882	Number of engines	E012182
+E007882	Type	E011714
+E007884	Aerodynamic configuration	E012229
+E007886	Type	E012172
+E007889	Country of origin	E009236
+E007888	Country of origin	E010663
+E007888	production unit	E003304
+E007888	flight speed	E012236
+E007893	Type	E011542
+E007894	Number of engines	E012182
+E007894	flight speed	E012236
+E007896	Type	E012270
+E007897	production unit	E006519
+E007897	Type	E012112
+E007898	Country of origin	E003799
+E007901	R&D unit	E011754
+E007902	Country of origin	E005861
+E007902	Number of engines	E012280
+E007904	Country of origin	E003189
+E007906	Category	E011434
+E007906	flight speed	E012236
+E007910	Number of engines	E012182
+E007916	Number of engines	E012182
+E007920	Type	E012131
+E007921	Category	E004769
+E007921	Type	E011513
+E007926	Category	E011478
+E007931	Number of engines	E012182
+E007932	Country of origin	E010720
+E007934	Country of origin	E003799
+E007939	Category	E011478
+E007941	Type	E012232
+E007944	Type	E012009
+E007945	Type	E012009
+E007947	Country of origin	E009236
+E007950	Country of origin	E003189
+E007953	Launch performance	E011496
+E007953	Category	E004769
+E007957	Type	E012084
+E007958	Country of origin	E003675
+E007959	Country of origin	E009236
+E007959	Launch performance	E012164
+E007960	R&D manufacturers	E005598
+E007962	Type	E012270
+E007966	Aerodynamic configuration	E012313
+E007986	Aerodynamic configuration	E012229
+E007986	flight speed	E012236
+E007988	Category	E011434
+E007988	Aerodynamic configuration	E012229
+E007991	Country of origin	E008115
+E007991	Category	E011434
+E007994	Number of engines	E012280
+E007994	R&D unit	E007983
+E007996	Category	E011434
+E007997	R&D unit	E007983
+E007997	flight speed	E012236
+E007998	Number of engines	E012182
+E007990	Country of origin	E008115
+E008048	flight speed	E012236
+E008088	Aerodynamic configuration	E012229
+E008089	Category	E011434
+E008091	Country of origin	E010663
+E008092	Category	E011434
+E008092	production unit	E008083
+E008093	Type	E005128
+E008094	Category	E011434
+E008094	Aerodynamic configuration	E012229
+E008095	Aerodynamic configuration	E012229
+E008095	production unit	E008083
+E008096	Type	E005128
+E008082	Category	E011434
+E008275	Chassis type	E011605
+E008276	Country of origin	E011753
+E008279	Category	E012251
+E008281	Chassis type	E011605
+E008277	Type	E011943
+E008283	Country of origin	E009236
+E008286	Country of origin	E005948
+E008289	Type	E011499
+E008312	Country of origin	E010663
+E008312	Number of engines	E012182
+E008316	Type	E011430
+E008320	Category	E011997
+E008323	development time	E011668
+E008324	Country of origin	E009236
+E008327	Type	E011430
+E008330	Country of origin	E011734
+E008331	Country of origin	E011753
+E008331	Category	E011434
+E008331	Aerodynamic configuration	E012313
+E008332	Country of origin	E010720
+E008333	flight speed	E012236
+E008334	Category	E012170
+E008335	Category	E011434
+E008335	Type	E009901
+E008336	production unit	E011645
+E008343	birth time	E011666
+E008347	Type	E012245
+E008348	Number of engines	E011733
+E008348	Aerodynamic configuration	E012248
+E008348	R&D unit	E011537
+E008348	flight speed	E012236
+E008353	Category	E004549
+E008356	Type	E011765
+E008358	Category	E011997
+E008366	Country of origin	E009236
+E008367	Country of origin	E009236
+E008369	Type	E011939
+E008371	Category	E011434
+E008371	Type	E011646
+E008372	Aerodynamic configuration	E011721
+E008374	flight speed	E012236
+E008377	Aerodynamic configuration	E012229
+E008378	Number of engines	E012182
+E008378	flight speed	E012236
+E008384	Category	E011478
+E008463	Category	E011434
+E008465	Type	E011714
+E008466	production unit	E012117
+E008466	flight speed	E012236
+E008550	Country of origin	E011734
+E008551	flight speed	E012236
+E008614	Type	E012084
+E008670	Category	E012170
+E008674	Aerodynamic configuration	E012229
+E008676	Aerodynamic configuration	E012229
+E008677	Category	E011434
+E008677	Aerodynamic configuration	E012181
+E008677	flight speed	E012236
+E008678	flight speed	E012236
+E008680	flight speed	E012236
+E008682	Country of origin	E005948
+E008683	Aerodynamic configuration	E012229
+E008686	Category	E011434
+E008688	flight speed	E012236
+E008689	flight speed	E012236
+E008702	Country of origin	E009236
+E008704	flight speed	E012236
+E008705	Country of origin	E011734
+E008705	Category	E011434
+E008705	flight speed	E012236
+E008706	R&D unit	E004964
+E008707	Category	E011434
+E008707	R&D unit	E002408
+E008708	Aerodynamic configuration	E012181
+E008710	Category	E011434
+E008710	Aerodynamic configuration	E012181
+E008709	Country of origin	E011734
+E008709	Type	E012271
+E008713	Launch performance	E011496
+E008715	R&D unit	E008643
+E008718	Aerodynamic configuration	E012248
+E008718	Type	E011543
+E008724	Number of engines	E012182
+E008725	Country of origin	E010663
+E008725	flight speed	E012236
+E008726	Number of engines	E012182
+E008727	Number of engines	E012182
+E008721	Category	E004549
+E008732	Number of engines	E011733
+E008733	Aerodynamic configuration	E012229
+E008731	Country of origin	E010663
+E008731	flight speed	E012236
+E008746	Category	E011434
+E008747	R&D unit	E009083
+E008761	Country of origin	E009506
+E008773	Category	E012251
+E008773	Type	E011943
+E008788	Country of origin	E010663
+E008789	Number of engines	E012280
+E008795	Country of origin	E009236
+E008795	Chassis type	E010996
+E008796	manufacturer	E004396
+E008796	Type	E002656
+E008798	Country of origin	E011836
+E008799	Aerodynamic configuration	E012248
+E008800	Number of engines	E012280
+E008802	Type	E012193
+E008804	Launch performance	E011496
+E008804	Type	E011499
+E008803	Launch performance	E011496
+E008809	Country of origin	E010663
+E008811	Current situation	E005690
+E008816	Type	E012193
+E008817	Category	E012170
+E008817	Type	E012073
+E008818	Category	E004549
+E008819	Category	E011478
+E008820	Category	E012210
+E008820	Latitude	E001333
+E008820	Longitude	E001968
+E008823	Type	E011474
+E008823	birth time	E011979
+E008825	Category	E012251
+E008829	Country of origin	E010663
+E008832	Chassis type	E010996
+E008859	Category	E011997
+E008859	Type	E012246
+E009140	Country of origin	E005861
+E009140	Aerodynamic configuration	E012229
+E009169	Country of origin	E011734
+E009171	Type	E005128
+E009171	flight speed	E012236
+E009340	Category	E012170
+E009464	Category	E011434
+E009464	Type	E012271
+E009494	Construction time	E012285
+E009517	Number of engines	E012280
+E009513	Aerodynamic configuration	E012248
+E009520	Country of origin	E009236
+E009522	Type	E011943
+E009528	Number of engines	E012182
+E009529	Type	E012270
+E009530	Chassis type	E011605
+E009531	Category	E011434
+E009531	flight speed	E012236
+E009533	Type	E011943
+E009535	Country of origin	E009236
+E009535	Category	E012251
+E009538	flight speed	E012236
+E009539	Chassis type	E011605
+E009541	Chassis type	E011605
+E009542	Number of engines	E012280
+E009544	flight speed	E009460
+E009543	Country of origin	E009215
+E009550	Country of origin	E009236
+E009552	Country of origin	E010663
+E009555	Category	E012251
+E009556	Country of origin	E003799
+E009561	Country of origin	E003799
+E009563	Category	E011434
+E009563	Aerodynamic configuration	E012229
+E009566	Aerodynamic configuration	E012248
+E009571	Category	E012251
+E009571	Type	E011829
+E009572	Number of engines	E012280
+E009572	flight speed	E012236
+E009576	Chassis type	E011605
+E009578	Country of origin	E010663
+E009578	Category	E012251
+E009579	Number of engines	E012280
+E009579	Category	E011434
+E009580	R&D time	E001028
+E009585	Category	E012251
+E009587	Type	E011474
+E009588	Category	E012210
+E009589	Chassis type	E011605
+E009593	Aerodynamic configuration	E012229
+E009593	flight speed	E012236
+E009594	Type	E011542
+E009595	Number of engines	E012280
+E009595	Aerodynamic configuration	E012248
+E009596	Country of origin	E005861
+E009596	Type	E011994
+E009598	Category	E011478
+E009598	Type	E012163
+E009599	Category	E012210
+E009605	Chassis type	E011605
+E009606	Country of origin	E010663
+E009611	Country of origin	E011753
+E009612	Country of origin	E009236
+E009613	Type	E011814
+E009614	Category	E004549
+E009630	Type	E012267
+E009632	Powerplant	E009120
+E009635	Chassis type	E010996
+E009652	Aerodynamic configuration	E012229
+E009652	flight speed	E012236
+E009653	Type	E011714
+E009732	launch location	E010795
+E009738	Country of origin	E005861
+E009747	launch location	E004931
+E009847	launch location	E012063
+E009847	Category	E012210
+E009564	Category	E012170
+E010615	Type	E009901
+E010616	Type	E012112
+E010617	Number of engines	E012280
+E010642	Country of origin	E010663
+E010644	Country of origin	E010663
+E010648	Country of origin	E010720
+E010651	Category	E011997
+E010658	Aerodynamic configuration	E012229
+E010664	Type	E012176
+E010689	Country of origin	E009236
+E010690	Country of origin	E009236
+E010690	production unit	E011207
+E010690	Type	E012270
+E010693	Category	E004549
+E010767	Category	E012170
+E010768	Category	E012251
+E010769	Category	E012251
+E010771	Type	E012270
+E010772	Country of origin	E012216
+E010772	Type	E011475
+E010775	Guidance system	E011826
+E010781	Country of origin	E003799
+E010784	Category	E004769
+E010785	Country of origin	E011734
+E010787	Category	E004769
+E010816	Type	E012112
+E010886	Category	E011434
+E010886	Aerodynamic configuration	E012181
+E010894	Type	E011485
+E010897	Country of origin	E010663
+E010908	Category	E012251
+E010908	Chassis type	E010996
+E010910	Type	E012131
+E010923	Type	E011475
+E010922	Country of origin	E003799
+E010979	production unit	E005459
+E011104	Type	E011432
+E011105	flight speed	E009460
+E011102	Type	E011431
+E011107	Country of origin	E009236
+E011109	Country of origin	E009236
+E011112	Country of origin	E010663
+E011113	R&D unit	E006533
+E011114	flight speed	E009460
+E011115	Category	E011997
+E011115	Type	E011430
+E011118	Number of engines	E011733
+E011118	Category	E011434
+E011121	Aerodynamic configuration	E011721
+E011122	Country of origin	E010663
+E011122	Category	E011434
+E011116	Type	E009739
+E011123	Country of origin	E010663
+E011123	flight speed	E012236
+E011124	Aerodynamic configuration	E012229
+E011127	Number of engines	E012182
+E011130	Category	E012251
+E011131	Aerodynamic configuration	E012272
+E011133	Aerodynamic configuration	E012248
+E011133	R&D unit	E012119
+E011133	Type	E011714
+E011134	Number of engines	E012280
+E011134	R&D unit	E007612
+E011136	Type	E011714
+E011137	Aerodynamic configuration	E012229
+E011138	Aerodynamic configuration	E012229
+E011141	Country of origin	E010663
+E011142	Category	E004769
+E011147	Type	E011465
+E011149	Type	E011803
+E011150	Type	E012009
+E011151	Category	E011478
+E011152	Country of origin	E003799
+E011153	Category	E011478
+E011189	Type	E009901
+E011190	Aerodynamic configuration	E012313
+E011191	Number of engines	E012280
+E011192	flight speed	E009460
+E011193	Category	E011434
+E011205	Category	E011434
+E011205	Type	E012112
+E011205	flight speed	E012236
+E011349	Number of engines	E012280
+E011354	Type	E011829
+E011355	Type	E011829
+E011360	manufacturer	E011567
+E011366	Country of origin	E003799
+E011367	Country of origin	E003799
+E011370	Category	E012251
+E011370	Type	E011943
+E011379	Type	E012193
+E011380	Launch performance	E011499
+E006226	Number of engines	E012182
+E011871	Aerodynamic configuration	E012313
+E011871	R&D unit	E012014
+E011873	R&D unit	E005957
+E011873	Type	E011465
+E011936	Launch performance	E012042
+E012148	manufacturer	E011852
+E012298	Category	E011478
+E012329	Category	E011997
+E012329	R&D unit	E002510
+E002871	Type	E011803
+E012330	Country of origin	E009236
+E012330	Tail device	E001593
+E012331	R&D unit	E002511
+E012332	R&D unit	E007687
+E012336	Country of origin	E009236
+E012337	R&D unit	E002511
+E012342	Category	E004549
+E012342	Fuze (Chinese name: yǐnxìn zhuāngzhì)	E010953
+E012344	development time	E001024
+E012345	Category	E004549
+E012345	Tail device	E008542
+E012346	Fuze (Chinese name: yǐnxìn zhuāngzhì)	E007815
+E012347	development time	E011912
+E012348	Country of origin	E009236
+E012349	Category	E004549
+E012350	Country of origin	E009236
+E012352	Caliber	E012187
+E012352	Type	E011500
+E012353	R&D unit	E002511
+E012355	Country of origin	E009236
+E012357	Category	E004549
+E012358	Fuze (Chinese name: yǐnxìn zhuāngzhì)	E010953
+E000178	Country of origin	E010663
+E009924	Current situation	E002366
+E000521	manufacturing plant	E005242
+E000521	Endurance range	E001328
+E002394	Type	E011632
+E000303	Type	E011513
+E000157	manufacturing plant	E005241
+E000216	Type	E011632
+E000301	Country of origin	E003799
+E007865	Type	E011601
+E000147	Type	E011742
+E004503	manufacturing plant	E012035
+E004503	Category	E012170
+E004503	Type	E011435
+E000459	Country of origin	E010720
+E000271	Guidance system	E012106
+E000668	Country of origin	E011836
+E000668	Category	E012251
+E000668	Type	E011943
+E000469	Construction time	E001028
+E000415	Country of origin	E010663
+E000372	Category	E011434
+E000218	Country of origin	E009236
+E000111	Country of origin	E010663
+E000111	Type	E011742
+E000312	Type	E012073
+E000337	Country of origin	E009480
+E000337	Current situation	E002366
+E010793	Type	E012084
+E000592	Country of origin	E011734
+E005396	Type	E011632
+E000431	Type	E011513
+E000214	Country of origin	E005861
+E000339	Country of origin	E010720
+E010788	Current situation	E005689
+E000121	Country of origin	E003799
+E000121	manufacturing plant	E011587
+E000395	Category	E012170
+E000396	Country of origin	E003799
+E000397	Current situation	E005689
+E000397	Type	E011742
+E000670	Category	E012251
+E000073	Category	E011478
+E003323	R&D unit	E011540
+E000074	Country of origin	E009480
+E000090	Type	E011992
+E000094	Country of origin	E011734
+E006158	Country of origin	E007506
+E006158	Type	E011742
+E000229	Type	E011474
+E000417	Type	E012163
+E000313	Current situation	E002366
+E000562	launch location	E005972
+E000562	Category	E012210
+E000356	Type	E011996
+E000248	Country of origin	E012064
+E000240	Predecessor	E008457
+E000222	Country of origin	E009480
+E008951	flight speed	E012236
+E000309	Type	E011608
+E000493	manufacturing plant	E007648
+E005306	Endurance range	E001235
+E000171	Current situation	E005690
+E000096	Operational range	E011484
+E000315	Category	E012170
+E000087	Category	E011434
+E000569	Category	E012170
+E009706	Country of origin	E010663
+E000512	Type	E011742
+E002839	Type	E011993
+E000659	Current situation	E008521
+E000081	Predecessor	E010265
+E000062	Type	E011475
+E000061	R&D unit	E007612
+E000061	Type	E011432
+E002779	Country of origin	E011734
+E000135	Country of origin	E003799
+E007847	Current situation	E002366
+E007847	Type	E011454
+E000581	Country of origin	E003799
+E000533	R&D time	E001056
+E009658	Current situation	E002507
+E009658	Type	E011632
+E000432	Operational range	E011484
+E000432	Current situation	E002366
+E000416	Country of origin	E011753
+E000429	Country of origin	E005861
+E002816	Country of origin	E010663
+E000425	Type	E011742
+E000421	Country of origin	E009236
+E000408	Category	E012170
+E000230	Country of origin	E009236
+E000648	Category	E012170
+E000649	manufacturing plant	E005242
+E000649	Category	E012170
+E000658	Operational range	E004522
+E000404	Type	E011742
+E000409	Category	E012170
+E007547	Country of origin	E010663
+E011252	Category	E012170
+E000357	Chassis type	E010996
+E010665	Current situation	E008521
+E000054	Country of origin	E010663
+E000434	Country of origin	E005861
+E000434	Category	E011478
+E000379	Type	E011714
+E000380	Type	E011714
+E002389	Type	E011435
+E000328	Current situation	E005690
+E000654	manufacturing plant	E005242
+E000654	Type	E011742
+E000654	Endurance range	E001328
+E010865	Type	E012056
+E000200	Type	E011513
+E008907	Category	E011997
+E000141	Country of origin	E011734
+E000146	Category	E011997
+E000167	Construction time	E001057
+E000460	Type	E011992
+E000671	Category	E012170
+E000671	Current situation	E002366
+E008342	Type	E012171
+E000334	Same type	E011734
+E000467	Country of origin	E010663
+E000467	Category	E012170
+E000502	Type	E011474
+E000498	Chassis type	E010996
+E009495	Current situation	E008521
+E000158	Current situation	E005690
+E000552	Category	E012170
+E000552	Construction time	E011671
+E000535	Type	E011802
+E000403	Type	E011454
+E000358	Category	E011434
+E000352	Type	E011632
+E000352	Endurance range	E001339
+E000353	Type	E011632
+E005391	Current situation	E005690
+E000273	Country of origin	E010720
+E000184	Category	E012170
+E000162	Endurance range	E008426
+E000636	Category	E012170
+E000267	Current situation	E005690
+E004464	Category	E011434
+E000330	Category	E011997
+E005384	Category	E012170
+E000104	Category	E012170
+E000104	Operational range	E011822
+E000454	Type	E012131
+E000453	Type	E011632
+E012361	Construction time	E001040
+E000220	manufacturing plant	E004765
+E000220	Construction time	E011984
+E000362	Country of origin	E009480
+E000362	Type	E011474
+E000332	Type	E011632
+E000547	Country of origin	E010663
+E002396	Country of origin	E009215
+E002396	Category	E012170
+E000496	Country of origin	E011734
+E000370	R&D time	E011903
+E000369	Construction time	E012285
+E000492	Chassis type	E011605
+E000289	Category	E012170
+E000513	Country of origin	E003799
+E000513	Category	E012170
+E000296	Country of origin	E003799
+E000296	Category	E012170
+E000476	Category	E012170
+E000293	manufacturing plant	E008985
+E000293	Current situation	E002366
+E000295	Type	E011742
+E000475	Country of origin	E003799
+E000475	Type	E011996
+E000075	Type	E011742
+E000568	Type	E011632
+E006609	Type	E012056
+E000299	manufacturing plant	E004132
+E000253	manufacturing plant	E005834
+E000253	Current situation	E005690
+E000237	Type	E011632
+E008140	R&D unit	E006520
+E000509	R&D unit	E003394
+E009133	Category	E012170
+E000262	manufacturing plant	E005577
+E000263	Country of origin	E003799
+E000517	manufacturing plant	E004132
+E000623	Endurance range	E001529
+E000466	Type	E011474
+E000233	Country of origin	E010663
+E000234	Type	E005128
+E002425	Category	E011997
+E002426	Country of origin	E005697
+E002427	Country of origin	E005697
+E009095	Country of origin	E010720
+E000265	Type	E011465
+E000053	Chassis type	E010996
+E000657	manufacturing plant	E005242
+E004253	Type	E011632
+E012359	manufacturer	E004396
+E012359	Type	E002656
+E009239	Type	E011632
+E000603	Country of origin	E009236
+E009048	Type	E011632
+E000627	Category	E012170
+E000113	Category	E012251
+E000113	Chassis type	E010996
+E000540	Category	E011997
+E000520	Type	E012163
+E000554	Category	E004549
+E000205	Country of origin	E011734
+E000389	Country of origin	E009215
+E000389	Category	E012170
+E000108	Category	E012170
+E000193	Number of engines	E012182
+E000193	Aerodynamic configuration	E012229
+E000376	Country of origin	E011734
+E000377	Country of origin	E011734
+E000491	Category	E012170
+E000667	Type	E012171
+E000560	Country of origin	E011734
+E000471	Category	E011997
+E000314	Aerodynamic configuration	E012272
+E000392	Category	E012170
+E000515	Country of origin	E003799
+E000608	Country of origin	E005697
+E000630	Type	E011742
+E000224	Category	E011997
+E000479	Type	E011474
+E000283	Type	E007849
+E000524	Chassis type	E010996
+E000666	Country of origin	E003799
+E000666	manufacturing plant	E005574
+E000664	Country of origin	E003799
+E000612	Orbit	E011700
+E000365	Category	E012170
+E000139	Country of origin	E011753
+E000191	Type	E012131
+E000501	Category	E012170
+E000490	Category	E012251
+E000584	Chassis type	E010996
+E000210	Endurance range	E010734
+E000504	Country of origin	E010614
+E000639	Country of origin	E003799
+E000382	Country of origin	E011734
+E000382	Type	E011454
+E000381	Operational range	E007147
+E000624	Country of origin	E011838
+E000642	manufacturing plant	E004132
+E000638	Category	E012170
+E000641	Country of origin	E003799
+E000518	Category	E004549
+E004743	Country of origin	E010720
+E004743	Endurance range	E001464
+E000284	Construction time	E001056
+E000132	Chassis type	E011605
+E000129	Country of origin	E010663
+E010669	Country of origin	E010663
+E010669	Endurance range	E001238
+E003264	Country of origin	E003675
+E000318	Type	E011993
+E000586	Category	E012170
+E000044	Type	E003948
+E000651	Category	E012170
+E002727	Country of origin	E009506
+E002727	Chassis type	E010996
+E008844	Construction time	E012285
+E000101	Category	E012170
+E000102	Type	E011742
+E000335	Type	E011513
+E002714	Current situation	E002366
+E000037	Category	E004549
+E002536	Number of engines	E012280
+E000041	Country of origin	E011734
+E000455	Category	E012170
+E002771	Type	E012131
+E000042	Type	E012267
+E000043	Category	E012170
+E000047	Country of origin	E005861
+E000354	Category	E011997
+E000576	Aerodynamic configuration	E011721
+E000576	flight speed	E012236
+E000250	Country of origin	E012051
+E000250	Current situation	E008521
+E000557	Type	E011474
+E000196	Category	E011997
+E000196	Type	E011431
+E005092	Country of origin	E012064
+E000168	Country of origin	E010720
+E000168	Aerodynamic configuration	E012248
+E000169	Country of origin	E010720
+E000368	Operational range	E011768
+E000647	Type	E011742
+E004208	development time	E001028
+E000128	Type	E012073
+E000258	Country of origin	E004531
+E010599	Country of origin	E011753
+E010248	Category	E012251
+E010601	Category	E012251
+E003950	Chassis type	E011605
+E007812	Category	E011478
+E009810	Country of origin	E003799
+E009810	Type	E011939
+E009835	Category	E012251
+E009830	Category	E004769
+E009829	Country of origin	E010663
+E009827	Type	E011575
+E007289	Country of origin	E005948
+E007289	Number of engines	E012280
+E007289	Type	E005128
+E007295	Type	E012270
+E007298	R&D unit	E007269
+E010876	manufacturer	E007710
+E010744	Category	E004769
+E005695	Type	E011608
+E006068	Category	E004769
+E004326	Category	E012170
+E004311	manufacturer	E003803
+E004312	manufacturer	E003803
+E004312	launch location	E011168
+E004315	Category	E011997
+E004318	Category	E011997
+E004319	Type	E012246
+E004320	Country of origin	E003799
+E005865	Type	E011608
+E003877	Country of origin	E003799
+E003830	Type	E012057
+E003828	Type	E012208
+E011969	Country of origin	E010720
+E002341	engine	E007967
+E002341	Category	E011434
+E002344	Country of origin	E003799
+E002344	Type	E011543
+E010699	Country of origin	E012051
+E010751	Aerodynamic configuration	E012229
+E010704	Country of origin	E003350
+E010704	Chassis type	E010996
+E010761	Category	E004769
+E010595	Type	E012112
+E010522	Country of origin	E005948
+E010568	Category	E012251
+E010591	Category	E004549
+E010592	Type	E012043
+E010588	Category	E004549
+E010530	R&D unit	E007271
+E010551	Country of origin	E005948
+E010551	Category	E012251
+E007549	Category	E011434
+E007549	flight speed	E012236
+E010602	Category	E011478
+E010260	Country of origin	E011753
+E008924	Country of origin	E003799
+E010739	Type	E011435
+E010298	Category	E011478
+E010301	Category	E012251
+E009421	manufacturer	E003115
+E009421	launch location	E010796
+E002754	manufacturer	E011539
+E011533	Country of origin	E011753
+E004700	Country of origin	E010663
+E005833	R&D unit	E011843
+E011529	Country of origin	E011972
+E005680	Type	E011575
+E005615	Aerodynamic configuration	E012313
+E005615	Type	E011714
+E005617	Number of engines	E012182
+E011816	Country of origin	E010663
+E005820	Country of origin	E005948
+E005634	Number of engines	E012182
+E005634	Category	E011434
+E005637	Category	E011434
+E005638	Number of engines	E011733
+E005672	Number of engines	E012280
+E005639	Country of origin	E009236
+E005673	Category	E011434
+E005673	Aerodynamic configuration	E012248
+E005640	Aerodynamic configuration	E012248
+E005642	Type	E011944
+E005670	Category	E004549
+E005678	Type	E011543
+E005582	Category	E011478
+E008029	Category	E004769
+E008028	Category	E004769
+E003669	Country of origin	E003799
+E003662	Category	E004769
+E003665	Type	E011575
+E011573	Category	E004769
+E003246	Country of origin	E005861
+E003239	manufacturer	E003231
+E003225	Combat history	E011044
+E003226	Type	E012232
+E003227	Launch performance	E012042
+E003227	Category	E004769
+E003230	Category	E004769
+E003237	manufacturer	E011849
+E003237	Launch performance	E011497
+E005073	Category	E004769
+E005076	Country of origin	E010663
+E005076	Type	E012211
+E008049	Aerodynamic configuration	E012229
+E005655	Country of origin	E011753
+E005655	Type	E011430
+E012365	Chassis type	E010996
+E005179	launch location	E008638
+E009039	manufacturing plant	E011278
+E003133	Country of origin	E011753
+E003133	Operational range	E011484
+E003133	Type	E011509
+E002392	Category	E012170
+E008081	Country of origin	E010663
+E008080	Latitude	E001333
+E005239	Category	E012170
+E004017	Country of origin	E009236
+E003567	Category	E004549
+E006274	Country of origin	E011753
+E002505	Chassis type	E011605
+E005165	launch location	E004787
+E005168	manufacturer	E009749
+E005168	launch location	E006191
+E005168	Category	E012210
+E005168	launch vehicle	E009244
+E004981	Type	E011575
+E010498	Aerodynamic configuration	E012313
+E010498	Type	E012112
+E010372	Category	E004549
+E010372	Type	E011994
+E008515	Country of origin	E010663
+E008515	Aerodynamic configuration	E012229
+E011403	Category	E011434
+E011404	Type	E005128
+E007509	Category	E012170
+E011991	Category	E004769
+E012314	Type	E011575
+E005669	Category	E012210
+E009052	Country of origin	E010663
+E009052	Type	E012026
+E010670	Country of origin	E005948
+E008519	Current situation	E008521
+E011746	Category	E004769
+E005556	Country of origin	E005948
+E009926	Country of origin	E011734
+E003707	Type	E011435
+E003647	Country of origin	E010663
+E006514	Country of origin	E003799
+E003168	Number of engines	E012280
+E005394	Type	E011632
+E009002	Category	E011434
+E003242	Country of origin	E009236
+E003243	Country of origin	E009236
+E009323	Category	E004769
+E009323	Type	E011575
+E009324	Type	E011575
+E008296	Country of origin	E003799
+E008300	Category	E011997
+E008300	Type	E012245
+E009507	Number of engines	E012182
+E005074	Type	E011499
+E006140	manufacturing plant	E006285
+E006140	Type	E011608
+E004008	Subtype	E002628
+E003677	Type	E012208
+E006134	Type	E011435
+E003347	Country of origin	E010663
+E003261	Number of engines	E012280
+E003443	Launch performance	E012164
+E003439	Type	E012084
+E003440	Country of origin	E010663
+E003448	Launch performance	E011499
+E009467	manufacturing plant	E011587
+E009467	Type	E012243
+E003177	Type	E012243
+E003170	launch location	E011168
+E007598	Country of origin	E011734
+E007618	flight speed	E012236
+E004280	Country of origin	E003799
+E007621	Category	E012170
+E007621	Type	E012243
+E003878	Country of origin	E005948
+E003710	Category	E012170
+E003710	Type	E011435
+E004538	Type	E011435
+E011314	Category	E004769
+E011314	Type	E011513
+E011315	Category	E004769
+E012098	Type	E011541
+E003336	Type	E011474
+E003339	Category	E012170
+E003339	Operational range	E011484
+E006126	Type	E012271
+E006128	Country of origin	E009236
+E006128	Number of engines	E012280
+E011579	Aerodynamic configuration	E003917
+E006129	Country of origin	E009236
+E006129	Category	E011434
+E003690	Category	E011434
+E003690	Type	E012013
+E006130	flight speed	E012236
+E003691	Number of engines	E012280
+E003691	flight speed	E012236
+E006131	Number of engines	E012280
+E006160	Type	E012163
+E003694	Category	E004769
+E006156	Category	E012210
+E011868	Category	E012210
+E003704	Type	E012158
+E005709	Category	E012170
+E005709	Type	E011509
+E007754	Category	E011478
+E007755	Country of origin	E009506
+E007755	Type	E011458
+E007756	Type	E011458
+E004336	Category	E011478
+E004336	Type	E012024
+E005094	Category	E012210
+E005094	Type	E012213
+E002635	Country of origin	E009236
+E004991	Category	E012170
+E009682	Type	E012043
+E009683	Production period	E012285
+E009155	Country of origin	E010663
+E009156	manufacturer	E009150
+E009156	Category	E004769
+E009159	Category	E004769
+E009146	Category	E004769
+E009158	Type	E012084
+E009342	Country of origin	E010720
+E009344	Country of origin	E010720
+E009297	Country of origin	E009506
+E005156	Category	E004769
+E005160	Number of engines	E012182
+E006618	Country of origin	E011753
+E011775	Category	E011434
+E005575	Country of origin	E010663
+E005575	manufacturer	E006519
+E005557	Chassis type	E011605
+E005278	development time	E011674
+E005190	Type	E011601
+E006196	Category	E011434
+E009300	Number of engines	E012182
+E010289	Model	E004547
+E010289	Category	E011478
+E010285	Type	E012131
+E010288	Type	E011943
+E010287	Type	E011943
+E004299	Category	E004769
+E004199	Category	E012210
+E004200	Category	E012210
+E004200	Type	E011990
+E005780	Country of origin	E010720
+E009933	Type	E011543
+E009933	flight speed	E012236
+E009937	Type	E011542
+E009938	Category	E011434
+E004761	Aerodynamic configuration	E012229
+E004761	Type	E011944
+E009939	Number of engines	E012280
+E009939	Category	E011434
+E009941	R&D unit	E009954
+E009942	Category	E011434
+E009942	Aerodynamic configuration	E012248
+E009317	Category	E012170
+E005183	Country of origin	E009236
+E007760	Type	E011990
+E004467	Category	E011478
+E004512	Current situation	E008521
+E011580	Country of origin	E005861
+E011580	Category	E004549
+E006254	Country of origin	E009236
+E006255	Category	E012170
+E009714	Type	E011499
+E008739	Category	E004549
+E008739	Type	E011541
+E003717	Number of engines	E012182
+E003717	R&D unit	E011581
+E003718	flight speed	E012236
+E003719	Country of origin	E010663
+E003719	Aerodynamic configuration	E012229
+E003723	Category	E011434
+E003725	Country of origin	E010663
+E003727	Category	E011434
+E003730	Number of engines	E012280
+E003732	Category	E011434
+E003733	Country of origin	E010663
+E003734	R&D unit	E003742
+E003735	Country of origin	E010663
+E003735	Type	E005128
+E003736	Category	E011434
+E003738	flight speed	E012236
+E003739	R&D unit	E003742
+E003740	flight speed	E012236
+E003741	Number of engines	E012280
+E003749	Category	E011434
+E002838	Category	E011478
+E011162	Type	E012056
+E007368	Current situation	E002366
+E004330	Number of engines	E012280
+E004330	Category	E011434
+E009664	Category	E012170
+E011256	Category	E012170
+E011255	Category	E012170
+E004112	Country of origin	E009215
+E004118	manufacturer	E004113
+E004118	Category	E004769
+E004123	Aerodynamic configuration	E012229
+E006962	Country of origin	E008138
+E006962	Category	E012170
+E005550	Fuze (Chinese name: yǐnxìn)	E009921
+E005550	Type	E011432
+E010758	Country of origin	E003799
+E009861	Country of origin	E005948
+E009861	Current situation	E002366
+E009861	Type	E012073
+E009858	Aerodynamic configuration	E012229
+E009137	Category	E011997
+E009862	Country of origin	E003799
+E009730	Endurance range	E000909
+E005465	Country of origin	E011734
+E003898	Country of origin	E010663
+E007757	Type	E011500
+E007758	R&D time	E011426
+E002812	Category	E012170
+E002829	Category	E011997
+E007826	development time	E011674
+E005131	Country of origin	E010663
+E007382	Operational range	E012063
+E007383	Type	E011608
+E006955	Category	E004549
+E006955	R&D unit	E011752
+E006945	Type	E011432
+E011008	Country of origin	E010663
+E011008	launch location	E004787
+E011008	Orbit	E006375
+E005246	Category	E012170
+E003999	Category	E012210
+E003998	manufacturer	E007402
+E002616	Number of engines	E012185
+E002617	Category	E011434
+E002618	Country of origin	E008115
+E002620	Type	E009901
+E002647	Type	E009901
+E002648	Number of engines	E012280
+E002648	Aerodynamic configuration	E012248
+E002649	Country of origin	E010696
+E002649	Aerodynamic configuration	E012229
+E002651	R&D unit	E002645
+E002651	flight speed	E012236
+E002646	Country of origin	E010696
+E002646	R&D unit	E002645
+E002628	manufacturing plant	E011882
+E002606	manufacturer	E003005
+E009240	Type	E012073
+E004274	Category	E012170
+E004274	Type	E011608
+E004273	Category	E012170
+E008144	manufacturer	E003807
+E008143	Country of origin	E003799
+E009031	manufacturer	E003807
+E008145	launch location	E003855
+E009032	launch vehicle	E006554
+E008147	Category	E012210
+E008147	launch vehicle	E000350
+E009034	Country of origin	E003799
+E004544	Category	E004769
+E006071	flight speed	E012236
+E008060	Category	E012170
+E004042	Country of origin	E010663
+E004042	Type	E005128
+E004030	Type	E011542
+E004687	Powerplant	E012197
+E004977	flight speed	E012236
+E011747	manufacturer	E005706
+E011747	first orbital launch	E005700
+E009932	Type	E011608
+E006295	Category	E011478
+E006295	Type	E012163
+E002488	Category	E011997
+E002488	Type	E012173
+E007538	Current situation	E008521
+E012010	Type	E011575
+E011253	Endurance range	E001953
+E003090	Type	E012245
+E004129	Category	E012170
+E008949	Category	E012170
+E008949	Endurance range	E000909
+E006189	Country of origin	E005948
+E006187	Country of origin	E005948
+E006188	Type	E012270
+E012072	Type	E002355
+E012074	Country of origin	E005697
+E012074	Type	E012073
+E006044	Category	E011997
+E002926	development time	E011915
+E002926	Type	E011541
+E003358	Country of origin	E003350
+E003356	Country of origin	E003350
+E003120	Launch performance	E012164
+E003120	Category	E004769
+E003122	Launch performance	E012164
+E003122	Type	E012193
+E003374	Type	E011509
+E003337	Tail device	E004022
+E003460	R&D unit	E009262
+E003434	Combat history	E012293
+E003458	Country of origin	E012216
+E003454	Country of origin	E012216
+E003454	Type	E011541
+E003384	Category	E012170
+E003384	Type	E007850
+E003427	flight speed	E012236
+E005495	Category	E011434
+E005495	Aerodynamic configuration	E012229
+E008023	Country of origin	E003675
+E004506	Country of origin	E010663
+E004506	R&D unit	E005114
+E007246	Number of engines	E012280
+E007247	Category	E011434
+E011005	manufacturer	E003115
+E003977	Country of origin	E003799
+E006324	Type	E012209
+E006324	Longitude	E006593
+E003334	Aerodynamic configuration	E012229
+E003974	Country of origin	E010663
+E003974	Endurance range	E001836
+E003990	Category	E011434
+E004906	Country of origin	E005861
+E012296	Type	E011509
+E006979	Launch performance	E012126
+E006979	Type	E012084
+E008906	Country of origin	E010720
+E009403	Aerodynamic configuration	E012248
+E011181	Country of origin	E003799
+E004167	Country of origin	E003675
+E004168	Category	E004769
+E011621	Number of engines	E012280
+E011621	Aerodynamic configuration	E012229
+E004209	Type	E011920
+E004550	launch location	E006191
+E011710	Type	E012073
+E008455	Type	E011943
+E004499	Category	E011434
+E004500	flight speed	E012236
+E004495	Chassis type	E010996
+E004493	Country of origin	E010720
+E005849	Country of origin	E005861
+E005849	Model	E011764
+E003130	Category	E012170
+E003130	Type	E011996
+E011834	Category	E012170
+E011259	Type	E011608
+E011285	Type	E011499
+E004993	Type	E011509
+E006417	Category	E011434
+E006417	Type	E011714
+E006417	flight speed	E012236
+E006418	flight speed	E012236
+E006423	Aerodynamic configuration	E012229
+E006423	flight speed	E012236
+E006424	Category	E011434
+E006421	Category	E012170
+E006421	Type	E011435
+E005791	Country of origin	E012199
+E005791	Category	E012170
+E004051	Category	E004769
+E004546	Category	E012210
+E008926	Number of engines	E012182
+E007107	Category	E012170
+E009461	manufacturing plant	E010822
+E011487	Country of origin	E010663
+E009718	Category	E011434
+E003914	flight speed	E012236
+E003915	Number of engines	E012182
+E004357	Category	E012170
+E004269	Category	E004769
+E004271	Category	E004769
+E009365	Country of origin	E002822
+E009351	Launch performance	E012164
+E009351	Type	E012084
+E009352	Type	E012084
+E009359	Type	E012043
+E009361	Country of origin	E002822
+E009361	Type	E012232
+E003520	R&D unit	E003650
+E009256	Number of engines	E012182
+E009276	Number of engines	E012182
+E009276	Category	E011434
+E009276	flight speed	E012236
+E008741	Country of origin	E010663
+E008741	Type	E011541
+E009308	Category	E004769
+E009310	Country of origin	E009236
+E009356	Country of origin	E002822
+E009356	Chassis type	E011605
+E009358	Country of origin	E002822
+E008776	Powerplant	E012197
+E008777	Country of origin	E011734
+E008777	Powerplant	E012197
+E008777	Fuze (Chinese name: yǐnxìn zhuāngzhì)	E012273
+E008805	R&D unit	E003304
+E007515	Category	E011997
+E007525	Type	E011575
+E007524	Type	E011575
+E009284	Country of origin	E003799
+E007685	Country of origin	E009236
+E009360	Country of origin	E002822
+E008905	Aerodynamic configuration	E012181
+E006617	Country of origin	E003799
+E004201	Country of origin	E010720
+E004201	flight speed	E012236
+E004351	Country of origin	E010720
+E008397	Category	E004769
+E005981	Chassis type	E010996
+E005984	Launch performance	E011496
+E005985	Type	E012245
+E005987	Country of origin	E005948
+E007154	Category	E011478
+E007155	Country of origin	E005948
+E009336	Category	E011997
+E009336	Type	E012245
+E009335	Country of origin	E010663
+E009335	manufacturer	E006535
+E009329	Category	E004769
+E009330	Country of origin	E012216
+E008105	launch location	E004931
+E003796	Country of origin	E010663
+E003796	Category	E012251
+E006990	Country of origin	E005861
+E006990	Category	E004769
+E006991	Launch performance	E012042
+E006991	Type	E012043
+E006985	Country of origin	E010720
+E006985	flight speed	E012236
+E006997	Launch performance	E012126
+E007336	Category	E012170
+E009778	Category	E012251
+E009778	birth time	E012285
+E006630	Country of origin	E010663
+E006631	Category	E012210
+E006633	launch vehicle	E006631
+E006623	manufacturer	E006454
+E006623	Category	E012210
+E006625	launch location	E006191
+E006434	flight speed	E012236
+E011743	Category	E012170
+E011743	Type	E011435
+E010736	Type	E012243
+E003223	Operational range	E012063
+E006470	Country of origin	E010720
+E005998	Country of origin	E011811
+E004203	Combat history	E011044
+E006002	Country of origin	E005831
+E008117	Type	E012158
+E006509	Type	E011608
+E012317	Category	E004769
+E012316	Category	E004769
+E003776	Combat history	E011042
+E003933	Type	E012084
+E003934	manufacturer	E011593
+E003937	Launch performance	E011496
+E003938	Country of origin	E010663
+E003944	Type	E012232
+E003930	Type	E012084
+E003931	Launch performance	E011496
+E003940	manufacturer	E011593
+E003940	Type	E012084
+E003928	Category	E004769
+E004004	Category	E004769
+E004974	manufacturing plant	E005577
+E004974	Category	E012170
+E004974	Current situation	E005690
+E009321	Country of origin	E010663
+E009321	Guidance system	E012070
+E005223	Chassis type	E010996
+E005175	R&D manufacturers	E005225
+E005236	Category	E011434
+E008875	Type	E012057
+E008876	Category	E012251
+E005385	Endurance range	E001803
+E003117	Aerodynamic configuration	E012229
+E004828	Type	E011575
+E010974	Country of origin	E010663
+E005383	Category	E012170
+E005383	Type	E011509
+E005470	Category	E011434
+E005470	Aerodynamic configuration	E012313
+E005470	R&D unit	E011278
+E004534	Country of origin	E010720
+E004532	Category	E012170
+E007374	manufacturing plant	E007447
+E005890	Country of origin	E003799
+E005890	Number of engines	E012280
+E005888	Type	E011714
+E005892	Category	E011434
+E005893	Country of origin	E003799
+E005893	Aerodynamic configuration	E012248
+E005896	Type	E011714
+E005901	Country of origin	E003799
+E005902	Category	E011434
+E005903	Category	E011434
+E005919	Category	E011434
+E011456	Category	E011434
+E012295	Type	E011432
+E003151	Category	E011434
+E003151	Aerodynamic configuration	E012229
+E003142	Category	E011434
+E003142	Type	E009901
+E003143	Type	E005128
+E003144	Category	E011434
+E003144	Aerodynamic configuration	E012229
+E003144	flight speed	E012236
+E003146	Country of origin	E010663
+E003148	R&D unit	E003152
+E003148	Type	E005128
+E003149	Country of origin	E010663
+E003149	Aerodynamic configuration	E012229
+E003149	R&D unit	E002566
+E003159	Type	E012270
+E003160	Number of engines	E012182
+E003160	Aerodynamic configuration	E012229
+E003161	Type	E005128
+E003161	flight speed	E012236
+E003155	Type	E005128
+E007082	Category	E004769
+E007090	Country of origin	E011753
+E007091	Launch performance	E011497
+E007089	Category	E004769
+E011948	Longitude	E001968
+E003451	Chassis type	E010996
+E007728	Country of origin	E003799
+E007728	manufacturing plant	E006009
+E007728	Current situation	E005690
+E009813	Category	E004769
+E010873	Number of engines	E012182
+E010880	Aerodynamic configuration	E012248
+E009009	Category	E004549
+E008897	Country of origin	E011753
+E008896	Country of origin	E011753
+E011631	Country of origin	E005831
+E004248	Country of origin	E005831
+E004912	Type	E011513
+E004925	Country of origin	E011734
+E004935	Category	E004769
+E004915	flight speed	E012236
+E004920	Type	E011513
+E008127	Category	E004549
+E003319	Category	E011434
+E003319	Type	E011543
+E003286	Country of origin	E010663
+E003286	R&D unit	E003304
+E003287	Aerodynamic configuration	E012248
+E003288	Type	E011681
+E003289	flight speed	E012236
+E003290	flight speed	E012236
+E003291	Country of origin	E010663
+E003291	production unit	E011537
+E003293	Type	E011944
+E003293	flight speed	E012236
+E003294	Category	E011434
+E003294	Aerodynamic configuration	E012248
+E003294	Type	E011944
+E003294	flight speed	E012236
+E003298	Category	E011434
+E003298	Aerodynamic configuration	E012229
+E003298	R&D unit	E011537
+E003299	Number of engines	E011733
+E003299	Category	E011434
+E003299	R&D unit	E011537
+E003300	R&D unit	E011537
+E003302	flight speed	E012236
+E003314	production unit	E011537
+E003305	Country of origin	E010663
+E003305	Number of engines	E012182
+E003305	flight speed	E012236
+E003307	Country of origin	E010663
+E003307	Number of engines	E012182
+E003308	Type	E012271
+E003309	Number of engines	E012280
+E003309	Category	E011434
+E003310	Type	E011714
+E003315	flight speed	E012236
+E003317	Country of origin	E010663
+E003317	Aerodynamic configuration	E012248
+E010613	launch location	E004787
+E006517	Category	E011434
+E006522	Country of origin	E010663
+E006523	Number of engines	E011733
+E006524	Country of origin	E010663
+E006524	Aerodynamic configuration	E012229
+E006546	production unit	E006515
+E006546	flight speed	E012236
+E007175	launch location	E006191
+E012138	manufacturer	E006004
+E007020	Country of origin	E010663
+E007023	Country of origin	E003799
+E007023	Category	E004769
+E007486	Aerodynamic configuration	E012313
+E007487	Type	E011465
+E005316	Country of origin	E003799
+E005316	Type	E011608
+E005467	Type	E011432
+E005408	production unit	E005400
+E005408	Type	E011714
+E005331	Country of origin	E003799
+E008917	Category	E011997
+E007024	Type	E012073
+E007036	Country of origin	E003799
+E005319	manufacturing plant	E011097
+E005320	Country of origin	E003799
+E005322	Category	E012170
+E007039	Country of origin	E003799
+E007040	Type	E012073
+E007045	Country of origin	E003799
+E007045	Type	E012073
+E008916	Country of origin	E010720
+E005344	Category	E004769
+E005605	Fuze (Chinese name: yǐnxìn zhuāngzhì)	E009915
+E005341	Type	E012172
+E005339	Country of origin	E003799
+E005684	Country of origin	E010720
+E011625	Category	E012210
+E004194	Country of origin	E010663
+E008570	Type	E012057
+E008017	Type	E011829
+E008020	Chassis type	E010996
+E004279	Endurance range	E012285
+E007058	Country of origin	E010663
+E007054	launch location	E004787
+E007059	manufacturer	E007405
+E005604	Type	E012246
+E005602	Category	E011997
+E011641	launch vehicle	E010732
+E007360	Type	E011541
+E011260	Country of origin	E003799
+E002777	Country of origin	E005948
+E007536	launch location	E004931
+E009717	Country of origin	E003799
+E009290	Country of origin	E005948
+E009290	Chassis type	E011605
+E012220	Country of origin	E010720
+E012220	Chassis type	E010996
+E009737	Category	E011997
+E009280	Category	E004769
+E009282	Category	E004769
+E009285	Category	E012170
+E005407	Aerodynamic configuration	E012313
+E005407	Type	E011714
+E009886	flight speed	E009460
+E004268	Type	E011608
+E009163	Country of origin	E009236
+E005935	Type	E011943
+E003780	Country of origin	E011811
+E011319	Type	E011454
+E011311	Category	E012170
+E011322	Category	E012170
+E004504	Country of origin	E003799
+E004505	Country of origin	E010663
+E004505	Category	E004769
+E009481	Aerodynamic configuration	E012248
+E011405	manufacturing plant	E011270
+E011405	Endurance range	E001921
+E009499	R&D manufacturers	E012011
+E011406	Type	E011435
+E010937	manufacturer	E005147
+E010938	Country of origin	E011753
+E010939	Type	E012084
+E010940	Country of origin	E011753
+E009729	Country of origin	E010663
+E011339	Country of origin	E005948
+E011339	manufacturing plant	E008878
+E011339	Endurance range	E001722
+E010930	Country of origin	E010663
+E003101	Type	E011943
+E009065	Type	E011432
+E009379	Country of origin	E003799
+E009382	Number of engines	E012280
+E009383	Aerodynamic configuration	E012181
+E009385	Type	E012013
+E009386	flight speed	E012236
+E009389	Aerodynamic configuration	E012181
+E009389	flight speed	E012236
+E009390	Category	E011434
+E011341	Country of origin	E003799
+E011341	Type	E012271
+E009394	Category	E011434
+E009394	flight speed	E012236
+E009395	flight speed	E012236
+E011397	Aerodynamic configuration	E012181
+E011397	Type	E011774
+E009397	Category	E011434
+E009398	Category	E011434
+E009398	flight speed	E012236
+E004275	flight speed	E012236
+E011344	Number of engines	E012280
+E011394	Country of origin	E003799
+E011348	First flight time	E001056
+E007379	Country of origin	E005948
+E007078	Country of origin	E012199
+E006507	Country of origin	E005697
+E004258	Model	E011764
+E004254	Fuze (Chinese name: yǐnxìn zhuāngzhì)	E006969
+E004254	Type	E011992
+E008541	Country of origin	E010720
+E008540	Country of origin	E010720
+E011942	manufacturer	E005949
+E011942	launch location	E004787
+E011942	Category	E012210
+E004537	Category	E004549
+E004537	Type	E011541
+E007415	Country of origin	E011734
+E007415	Number of engines	E012182
+E009028	Category	E012210
+E009024	Category	E012210
+E009029	Country of origin	E003799
+E009025	Latitude	E001623
+E009023	Latitude	E001623
+E009019	Category	E012210
+E009040	Country of origin	E005948
+E003973	Category	E012170
+E009013	Category	E011434
+E009013	flight speed	E012236
+E009053	Current situation	E008521
+E004804	flight speed	E012236
+E004805	Type	E011543
+E004805	flight speed	E012236
+E004811	Type	E011543
+E004811	flight speed	E012236
+E004813	Type	E009901
+E004812	Category	E011434
+E004824	Aerodynamic configuration	E012229
+E004848	Current situation	E008521
+E002478	Type	E011435
+E003926	Category	E012170
+E003995	launch vehicle	E005475
+E002457	Number of engines	E012280
+E002459	Category	E011434
+E002460	R&D unit	E002455
+E002463	Category	E011434
+E002465	Type	E011944
+E002466	Country of origin	E010720
+E002466	Category	E011434
+E002466	Type	E011944
+E002443	Country of origin	E003799
+E002443	Number of engines	E011733
+E002443	Category	E011434
+E002443	R&D unit	E008979
+E002442	Type	E011681
+E002453	Category	E004769
+E003956	Country of origin	E010663
+E009470	Country of origin	E003799
+E006166	manufacturing plant	E007291
+E006166	Type	E011435
+E009931	Type	E011608
+E002738	Country of origin	E005831
+E007181	flight speed	E012236
+E007182	Type	E012271
+E007184	engine	E010125
+E007184	Type	E012271
+E007184	flight speed	E012236
+E007185	Country of origin	E009236
+E007186	Category	E011434
+E007186	Aerodynamic configuration	E012181
+E007189	Number of engines	E012280
+E007189	Aerodynamic configuration	E012181
+E007188	Category	E011434
+E007190	Category	E011434
+E007190	Aerodynamic configuration	E012181
+E007180	Number of engines	E012280
+E011935	Type	E012271
+E007229	Country of origin	E010720
+E007240	manufacturer	E005114
+E007240	Combat history	E012293
+E007195	Category	E011434
+E007195	R&D unit	E007223
+E007195	flight speed	E012236
+E007197	Country of origin	E009236
+E007198	flight speed	E009460
+E007199	Country of origin	E009236
+E007194	Number of engines	E012182
+E007200	Number of engines	E012182
+E007200	production unit	E007223
+E007201	Number of engines	E012280
+E007202	Category	E011434
+E007203	Number of engines	E012182
+E007204	flight speed	E012236
+E007206	Number of engines	E012280
+E007232	Category	E011434
+E008231	Type	E012193
+E008232	Type	E012193
+E009192	Country of origin	E005831
+E011830	launch location	E010795
+E011830	Longitude	E000872
+E005532	Country of origin	E003799
+E005535	Category	E011997
+E005537	Type	E012245
+E005539	Category	E011997
+E005541	Country of origin	E003799
+E005531	Category	E011997
+E005531	Type	E012245
+E005530	Type	E012245
+E005527	Country of origin	E003799
+E008472	Category	E011997
+E008475	development time	E001056
+E008475	Type	E011432
+E007531	Country of origin	E011734
+E007532	Category	E011434
+E010807	launch location	E004931
+E008887	Type	E012084
+E008629	Type	E011435
+E010837	Country of origin	E012199
+E010837	Launch performance	E012164
+E010838	Type	E011939
+E010831	Chassis type	E010996
+E010858	Category	E012170
+E011006	Launch performance	E011496
+E010871	Type	E011509
+E010857	Country of origin	E003189
+E010857	Type	E012232
+E008555	Category	E011997
+E008555	Type	E011431
+E008549	Country of origin	E009480
+E008549	Type	E011432
+E008565	Country of origin	E010663
+E008595	Type	E012211
+E008553	Aerodynamic configuration	E012181
+E008554	Number of engines	E012182
+E008597	launch vehicle	E004212
+E002558	Category	E012251
+E002558	Chassis type	E011605
+E002575	Country of origin	E010663
+E002578	manufacturer	E003929
+E002579	Category	E004769
+E002557	Country of origin	E010663
+E002557	Category	E011478
+E010623	Country of origin	E010663
+E010636	development time	E001013
+E010637	Country of origin	E010663
+E010637	Type	E011814
+E005937	Country of origin	E010720
+E005937	Type	E011486
+E009056	Country of origin	E010663
+E012097	Category	E011434
+E010718	Country of origin	E010663
+E010718	Category	E012251
+E008900	flight speed	E012236
+E009063	R&D unit	E012174
+E009063	Type	E011465
+E009064	Number of engines	E011733
+E009064	Type	E011542
+E006042	Country of origin	E012216
+E010686	Type	E011435
+E008271	Number of engines	E012182
+E008271	Aerodynamic configuration	E012229
+E011524	manufacturer	E004465
+E011399	Category	E012170
+E005358	Country of origin	E005948
+E002685	Type	E006283
+E010994	Category	E011434
+E010994	Type	E011714
+E010994	flight speed	E012236
+E009204	Country of origin	E005948
+E009409	Country of origin	E009236
+E009409	Number of engines	E012182
+E009409	Category	E011434
+E009409	Aerodynamic configuration	E012248
+E009409	flight speed	E012236
+E009412	Aerodynamic configuration	E012248
+E009412	production unit	E009432
+E009411	Number of engines	E012280
+E009413	Aerodynamic configuration	E012248
+E009414	Number of engines	E012280
+E009414	flight speed	E009460
+E009415	Number of engines	E012280
+E009417	flight speed	E012236
+E009418	Category	E011434
+E009418	R&D unit	E009427
+E009419	Type	E011714
+E009420	R&D unit	E012237
+E009420	flight speed	E012236
+E009446	Country of origin	E004766
+E009447	Country of origin	E010720
+E009231	Production period	E011909
+E009234	Type	E011513
+E003140	Country of origin	E010720
+E003140	Category	E011434
+E003412	Construction time	E012285
+E005777	Country of origin	E010663
+E005777	Type	E012232
+E011402	Type	E005128
+E004367	Country of origin	E007506
+E007357	Type	E012043
+E006476	Country of origin	E010720
+E006476	Type	E011742
+E006483	Operational range	E012063
+E006483	Endurance range	E001675
+E006472	Country of origin	E003350
+E006472	R&D unit	E011691
+E011064	Aerodynamic configuration	E012229
+E011064	Type	E005128
+E004754	Country of origin	E005861
+E008834	Number of engines	E012280
+E008835	flight speed	E012236
+E008853	Category	E012170
+E008853	Type	E012073
+E008691	Country of origin	E009236
+E008691	Guidance system	E003952
+E008692	Type	E012245
+E008700	Country of origin	E009236
+E008893	Combat history	E011717
+E008847	Country of origin	E011836
+E009719	Category	E011478
+E009873	Type	E011474
+E007342	Current situation	E008521
+E003283	Type	E011575
+E009864	Category	E012170
+E009863	Category	E004769
+E004820	Country of origin	E010720
+E004820	Number of engines	E012280
+E006013	Country of origin	E003799
+E006013	Aerodynamic configuration	E012248
+E006013	flight speed	E012236
+E008981	Category	E011997
+E006264	Operational range	E012063
+E005798	Country of origin	E010663
+E007251	Country of origin	E011734
+E009068	Category	E011434
+E009068	Type	E011646
+E010986	Type	E011575
+E010984	Type	E011575
+E009075	Country of origin	E009506
+E009075	Category	E004769
+E009076	Type	E012084
+E008756	Type	E012084
+E008757	Launch performance	E012165
+E008758	manufacturer	E008919
+E008760	Category	E004769
+E003895	Category	E004549
+E009087	Aerodynamic configuration	E012181
+E009087	R&D unit	E009086
+E009088	Country of origin	E010663
+E009088	Category	E011434
+E009090	flight speed	E012236
+E009099	Country of origin	E009236
+E003896	Country of origin	E010663
+E011172	Category	E011434
+E011172	Type	E011542
+E005938	launch location	E004931
+E005994	Category	E012210
+E011408	Category	E004549
+E011408	development time	E011659
+E008063	Powerplant	E012197
+E004334	Country of origin	E011753
+E003215	Category	E011434
+E003215	Aerodynamic configuration	E012229
+E003215	Type	E005128
+E003167	development time	E011975
+E003193	Aerodynamic configuration	E012181
+E003192	Number of engines	E012280
+E003192	Aerodynamic configuration	E012181
+E003192	R&D unit	E011520
+E003194	Country of origin	E010663
+E003194	flight speed	E012236
+E003197	R&D unit	E011520
+E003198	Country of origin	E010663
+E003198	Aerodynamic configuration	E012181
+E003200	Country of origin	E010663
+E003201	Number of engines	E012280
+E003201	Type	E012013
+E003203	Aerodynamic configuration	E012181
+E003208	flight speed	E012236
+E003212	Category	E011434
+E003212	Type	E011714
+E003213	Country of origin	E010663
+E003213	R&D unit	E003205
+E003221	Country of origin	E010663
+E008257	Type	E011920
+E004711	Country of origin	E005831
+E004711	flight speed	E012236
+E009070	Country of origin	E010663
+E008970	Type	E011939
+E002475	Country of origin	E005948
+E005443	Type	E011499
+E005434	Category	E004769
+E005434	Type	E011499
+E005447	manufacturer	E005428
+E005447	Type	E011939
+E005435	Launch performance	E011499
+E005438	Category	E004769
+E005441	manufacturer	E005432
+E005450	manufacturer	E005433
+E005452	Country of origin	E011753
+E005453	Country of origin	E011753
+E005454	Category	E004769
+E005454	Type	E012232
+E005442	Type	E012193
+E007844	manufacturer	E011528
+E009453	Country of origin	E003799
+E009455	Type	E011608
+E009450	Country of origin	E011734
+E009450	flight speed	E012236
+E009452	Aerodynamic configuration	E012181
+E005266	Country of origin	E003799
+E005266	flight speed	E012236
+E004151	Country of origin	E011734
+E004152	Country of origin	E011734
+E004152	Type	E005128
+E004153	Country of origin	E011734
+E004153	Category	E011434
+E004154	Number of engines	E012280
+E004155	R&D unit	E004899
+E009900	manufacturer	E006525
+E009900	Category	E012210
+E011327	Type	E005128
+E011184	Category	E011434
+E011184	Type	E005128
+E011184	flight speed	E012236
+E011328	flight speed	E012236
+E011325	Category	E011434
+E011325	Aerodynamic configuration	E012229
+E011325	production unit	E003816
+E011329	Aerodynamic configuration	E012248
+E006616	Aerodynamic configuration	E012313
+E006616	flight speed	E012236
+E011330	Aerodynamic configuration	E012229
+E011330	R&D unit	E008979
+E011185	Category	E011434
+E011185	flight speed	E012236
+E011333	Country of origin	E003799
+E011333	Aerodynamic configuration	E012229
+E011334	Country of origin	E003799
+E011186	Country of origin	E003799
+E011186	flight speed	E012236
+E011336	Number of engines	E011733
+E011336	Type	E009901
+E011337	engine	E001698
+E011337	Aerodynamic configuration	E012229
+E011337	flight speed	E012236
+E011187	Aerodynamic configuration	E012229
+E011324	Country of origin	E003799
+E011324	R&D unit	E008978
+E009303	Number of engines	E012182
+E009303	Aerodynamic configuration	E012229
+E009303	Type	E012270
+E011298	Current situation	E005689
+E011300	Category	E012170
+E011301	Current situation	E005690
+E004540	Type	E011601
+E011305	Type	E011601
+E011291	Current situation	E008521
+E011291	Type	E012243
+E004362	Fuze (Chinese name: yǐnxìn zhuāngzhì)	E009908
+E003666	Type	E011575
+E003664	Category	E004769
+E010730	Country of origin	E012178
+E010730	Production period	E011985
+E010730	Type	E011575
+E010731	Category	E004769
+E004345	R&D unit	E004342
+E008501	Category	E012210
+E008505	Type	E002656
+E008493	Country of origin	E003799
+E008493	Category	E012210
+E008494	Type	E002656
+E008495	launch location	E006019
+E008496	Category	E012210
+E008498	Country of origin	E003799
+E007442	Country of origin	E005948
+E007442	Operational range	E012063
+E007442	Type	E011608
+E006506	Country of origin	E010663
+E005196	Country of origin	E010663
+E006305	Type	E011509
+E010812	Category	E012210
+E010811	Type	E012211
+E011175	Country of origin	E003799
+E011175	Category	E012210
+E011176	manufacturer	E003807
+E005812	Type	E012193
+E009473	manufacturing plant	E011278
+E009473	Type	E011608
+E005810	launch vehicle	E005565
+E005072	Category	E011434
+E005072	Type	E005128
+E002624	Category	E004549
+E002625	Type	E011992
+E011392	Endurance range	E001646
+E008456	Country of origin	E010720
+E010682	Current situation	E005690
+E006549	Type	E011920
+E006581	Type	E011920
+E006563	manufacturer	E003802
+E006579	Category	E012210
+E006580	Category	E012210
+E006571	launch location	E009689
+E006571	Category	E012210
+E006583	manufacturer	E003802
+E007452	Country of origin	E005948
+E007452	Category	E012170
+E007451	Category	E012170
+E007157	Category	E004769
+E006504	Country of origin	E003799
+E006504	Type	E011430
+E002634	Country of origin	E009236
+E006135	Current situation	E008521
+E002697	Country of origin	E011734
+E002851	Type	E011742
+E002430	Country of origin	E005861
+E002430	Aerodynamic configuration	E012181
+E002430	flight speed	E012236
+E002495	Country of origin	E011734
+E002495	Type	E011765
+E002535	development time	E001029
+E011442	Type	E011939
+E002193	Guidance system	E011827
+E002676	Type	E002656
+E002483	Country of origin	E010663
+E002758	Country of origin	E002687
+E002759	Country of origin	E012216
+E002760	manufacturer	E009260
+E002763	manufacturer	E009260
+E002764	Country of origin	E012216
+E002767	Type	E012084
+E002429	Country of origin	E004018
+E002354	Country of origin	E005948
+E002655	Type	E012213
+E002787	Country of origin	E010663
+E002787	Type	E011920
+E002598	flight speed	E012236
+E002553	Category	E011434
+E002600	Category	E011434
+E002741	Category	E012210
+E002741	Type	E012254
+E002423	Operational range	E012063
+E002749	Type	E011541
+E002732	Country of origin	E003799
+E002733	Category	E004769
+E002733	Type	E011575
+E006432	Country of origin	E010663
+E006640	Country of origin	E005948
+E009627	Type	E012246
+E009712	Launch performance	E008946
+E011179	Country of origin	E003799
+E011179	R&D unit	E011400
+E011179	Type	E012172
+E011210	Aerodynamic configuration	E012229
+E011213	Category	E011434
+E011214	Category	E011434
+E011215	Aerodynamic configuration	E012229
+E011217	Type	E011714
+E011218	Category	E011434
+E011218	Aerodynamic configuration	E012229
+E011218	production unit	E012319
+E011209	Type	E011714
+E011221	R&D unit	E011246
+E011221	flight speed	E012236
+E011223	Country of origin	E009236
+E011224	Aerodynamic configuration	E012248
+E011225	production unit	E011207
+E011227	production unit	E011207
+E011230	Aerodynamic configuration	E012248
+E011231	Country of origin	E009236
+E011231	Aerodynamic configuration	E012248
+E011231	production unit	E011207
+E011232	Type	E011714
+E011232	flight speed	E012236
+E011229	Number of engines	E012182
+E011234	Number of engines	E012259
+E011236	Aerodynamic configuration	E012229
+E011236	flight speed	E012236
+E011237	Number of engines	E012182
+E011238	Number of engines	E012182
+E011239	Type	E012270
+E011239	flight speed	E012236
+E011243	Country of origin	E009236
+E011243	production unit	E012319
+E011244	Country of origin	E009236
+E009166	Country of origin	E003799
+E009842	Type	E011541
+E005404	Number of engines	E012280
+E005405	Aerodynamic configuration	E012248
+E005405	Type	E005128
+E005398	Aerodynamic configuration	E012229
+E005398	production unit	E011609
+E005398	Type	E011714
+E005560	Type	E011475
+E005555	Category	E004549
+E007929	Category	E011997
+E012381	Country of origin	E003799
+E012382	Country of origin	E003799
+E012383	Fuze (Chinese name: yǐnxìn)	E005771
+E002654	Operational range	E012063
+E002654	Type	E011509
+E002653	Country of origin	E005948
+E002653	Category	E012170
+E006014	Country of origin	E003799
+E009707	Country of origin	E003799
+E009707	Number of engines	E012182
+E002633	Country of origin	E003799
+E010970	Category	E004769
+E010972	Type	E012084
+E004737	Country of origin	E003799
+E004737	Type	E002656
+E004738	Category	E012210
+E004740	Country of origin	E003799
+E004740	launch location	E009689
+E004741	Category	E012210
+E009378	Chassis type	E011605
+E005600	Aerodynamic configuration	E012229
+E005485	manufacturing plant	E005954
+E004796	Category	E004769
+E008056	Country of origin	E010663
+E004539	Guidance system	E005719
+E004539	Category	E011997
+E005507	Category	E012170
+E007070	R&D unit	E007071
+E007050	Aerodynamic configuration	E012248
+E006975	Type	E011632
+E007075	Type	E011541
+E006957	Country of origin	E011734
+E009200	flight speed	E012236
+E012250	Category	E004549
+E011793	Type	E012073
+E005489	Category	E012170
+E006155	Country of origin	E005948
+E010975	Type	E012084
+E004774	Country of origin	E003799
+E008620	Type	E012084
+E008622	manufacturer	E008616
+E008622	Launch performance	E012125
+E008622	Type	E012084
+E008621	Country of origin	E010663
+E008621	manufacturer	E008616
+E009001	Category	E012170
+E005282	Aerodynamic configuration	E012248
+E005282	flight speed	E012236
+E004445	Number of engines	E012182
+E011199	Type	E011431
+E011203	Type	E012172
+E004438	Type	E012173
+E004439	Category	E011997
+E004443	R&D unit	E003815
+E006965	Type	E012211
+E007116	Country of origin	E010663
+E007116	Category	E011434
+E007116	Type	E011944
+E007118	R&D unit	E011645
+E007124	flight speed	E012236
+E007121	Country of origin	E010663
+E007121	Number of engines	E012280
+E008845	Country of origin	E010720
+E008845	Type	E011575
+E011268	Type	E011575
+E003349	Country of origin	E010663
+E000675	Country of origin	E003799
